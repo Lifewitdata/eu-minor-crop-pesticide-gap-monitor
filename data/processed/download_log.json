@@ -1,0 +1,179 @@
+{
+  "accessed": "2026-12-14",
+  "datasets": [
+    "apro_cpsh1",
+    "aei_pestuse"
+  ],
+  "eu27_countries": [
+    "BE",
+    "BG",
+    "CZ",
+    "DK",
+    "DE",
+    "EE",
+    "IE",
+    "EL",
+    "ES",
+    "FR",
+    "HR",
+    "IT",
+    "CY",
+    "LV",
+    "LT",
+    "LU",
+    "HU",
+    "MT",
+    "NL",
+    "AT",
+    "PL",
+    "PT",
+    "RO",
+    "SI",
+    "SK",
+    "FI",
+    "SE"
+  ],
+  "years": [
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+  ],
+  "crops_selected": [
+    "C1100",
+    "C1300",
+    "C1500",
+    "R1000",
+    "R2000",
+    "I1110",
+    "I1120",
+    "W1000",
+    "F1110",
+    "O1000",
+    "C2000",
+    "P1100",
+    "P1200",
+    "P9000",
+    "I3000",
+    "I4000",
+    "I5000",
+    "V1100",
+    "V1200",
+    "V1300",
+    "V2100",
+    "V2300",
+    "V2500",
+    "V2600",
+    "V3100",
+    "V3200",
+    "V3410",
+    "V3420",
+    "V3600",
+    "V4100",
+    "V4210",
+    "V4500",
+    "V4600",
+    "V5100",
+    "V5200",
+    "S0000",
+    "F1120",
+    "F1210",
+    "F1230",
+    "F1240",
+    "F1250",
+    "F2200",
+    "F3200",
+    "F3300",
+    "F4100",
+    "F4200",
+    "F4300",
+    "T1000",
+    "T3000",
+    "U1000"
+  ],
+  "requests": [
+    {
+      "dataset": "apro_cpsh1",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/apro_cpsh1?format=JSON&lang=EN&crops=C1100&crops=C1300&crops=C1500&crops=R1000&crops=R2000&crops=I1110&crops=I1120&crops=W1000&crops=F1110&crops=O1000&crops=C2000&crops=P1100&strucpro=AR_THS_HA&strucpro=HPRD_HUMD_EU_THS_T&strucpro=YLD_HUMD_EU_T_HA&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=EU27_2020&time=2010&time=2011&time=2012&time=2013&time=2014&time=2015&time=2016&time=2017&time=2018&time=2019&time=2020&time=2021&time=2022&time=2023&time=2024",
+      "rows": 12702,
+      "updated": "2026-12-11T23:00:00+0100"
+    },
+    {
+      "dataset": "apro_cpsh1",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/apro_cpsh1?format=JSON&lang=EN&crops=P1200&crops=P9000&crops=I3000&crops=I4000&crops=I5000&crops=V1100&crops=V1200&crops=V1300&crops=V2100&crops=V2300&crops=V2500&crops=V2600&strucpro=AR_THS_HA&strucpro=HPRD_HUMD_EU_THS_T&strucpro=YLD_HUMD_EU_T_HA&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=EU27_2020&time=2010&time=2011&time=2012&time=2013&time=2014&time=2015&time=2016&time=2017&time=2018&time=2019&time=2020&time=2021&time=2022&time=2023&time=2024",
+      "rows": 10730,
+      "updated": "2026-12-11T23:00:00+0100"
+    },
+    {
+      "dataset": "apro_cpsh1",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/apro_cpsh1?format=JSON&lang=EN&crops=V3100&crops=V3200&crops=V3410&crops=V3420&crops=V3600&crops=V4100&crops=V4210&crops=V4500&crops=V4600&crops=V5100&crops=V5200&crops=S0000&strucpro=AR_THS_HA&strucpro=HPRD_HUMD_EU_THS_T&strucpro=YLD_HUMD_EU_T_HA&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=EU27_2020&time=2010&time=2011&time=2012&time=2013&time=2014&time=2015&time=2016&time=2017&time=2018&time=2019&time=2020&time=2021&time=2022&time=2023&time=2024",
+      "rows": 9940,
+      "updated": "2026-12-11T23:00:00+0100"
+    },
+    {
+      "dataset": "apro_cpsh1",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/apro_cpsh1?format=JSON&lang=EN&crops=F1120&crops=F1210&crops=F1230&crops=F1240&crops=F1250&crops=F2200&crops=F3200&crops=F3300&crops=F4100&crops=F4200&crops=F4300&crops=T1000&strucpro=AR_THS_HA&strucpro=HPRD_HUMD_EU_THS_T&strucpro=YLD_HUMD_EU_T_HA&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=EU27_2020&time=2010&time=2011&time=2012&time=2013&time=2014&time=2015&time=2016&time=2017&time=2018&time=2019&time=2020&time=2021&time=2022&time=2023&time=2024",
+      "rows": 9754,
+      "updated": "2026-12-11T23:00:00+0100"
+    },
+    {
+      "dataset": "apro_cpsh1",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/apro_cpsh1?format=JSON&lang=EN&crops=T3000&crops=U1000&strucpro=AR_THS_HA&strucpro=HPRD_HUMD_EU_THS_T&strucpro=YLD_HUMD_EU_T_HA&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=EU27_2020&time=2010&time=2011&time=2012&time=2013&time=2014&time=2015&time=2016&time=2017&time=2018&time=2019&time=2020&time=2021&time=2022&time=2023&time=2024",
+      "rows": 1611,
+      "updated": "2026-12-11T23:00:00+0100"
+    },
+    {
+      "dataset": "aei_pestuse",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/aei_pestuse?format=JSON&lang=EN&crops=C1100&crops=C1300&crops=C1500&crops=R1000&crops=R2000&crops=I1110&crops=I1120&crops=W1000&pesticid=F&pesticid=H&pesticid=I&pesticid=M&pesticid=PGR&pesticid=ZR&unit=KG&unit=HA&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&time=2010&time=2011&time=2012&time=2013&time=2014&time=2015&time=2016&time=2017&time=2018&time=2019&time=2020&time=2021&time=2022&time=2023&time=2024",
+      "rows": 1603,
+      "updated": "2026-11-30T23:00:00+0100"
+    },
+    {
+      "dataset": "aei_pestuse",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/aei_pestuse?format=JSON&lang=EN&crops=F1110&crops=O1000&crops=C2000&crops=P1100&crops=P1200&crops=P9000&crops=I3000&crops=I4000&pesticid=F&pesticid=H&pesticid=I&pesticid=M&pesticid=PGR&pesticid=ZR&unit=KG&unit=HA&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&time=2010&time=2011&time=2012&time=2013&time=2014&time=2015&time=2016&time=2017&time=2018&time=2019&time=2020&time=2021&time=2022&time=2023&time=2024",
+      "rows": 687,
+      "updated": "2026-11-30T23:00:00+0100"
+    },
+    {
+      "dataset": "aei_pestuse",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/aei_pestuse?format=JSON&lang=EN&crops=I5000&crops=V1100&crops=V1200&crops=V1300&crops=V2100&crops=V2300&crops=V2500&crops=V2600&pesticid=F&pesticid=H&pesticid=I&pesticid=M&pesticid=PGR&pesticid=ZR&unit=KG&unit=HA&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&time=2010&time=2011&time=2012&time=2013&time=2014&time=2015&time=2016&time=2017&time=2018&time=2019&time=2020&time=2021&time=2022&time=2023&time=2024",
+      "rows": 586,
+      "updated": "2026-11-30T23:00:00+0100"
+    },
+    {
+      "dataset": "aei_pestuse",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/aei_pestuse?format=JSON&lang=EN&crops=V3100&crops=V3200&crops=V3410&crops=V3420&crops=V3600&crops=V4100&crops=V4210&crops=V4500&pesticid=F&pesticid=H&pesticid=I&pesticid=M&pesticid=PGR&pesticid=ZR&unit=KG&unit=HA&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&time=2010&time=2011&time=2012&time=2013&time=2014&time=2015&time=2016&time=2017&time=2018&time=2019&time=2020&time=2021&time=2022&time=2023&time=2024",
+      "rows": 979,
+      "updated": "2026-11-30T23:00:00+0100"
+    },
+    {
+      "dataset": "aei_pestuse",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/aei_pestuse?format=JSON&lang=EN&crops=V4600&crops=V5100&crops=V5200&crops=S0000&crops=F1120&crops=F1210&crops=F1230&crops=F1240&pesticid=F&pesticid=H&pesticid=I&pesticid=M&pesticid=PGR&pesticid=ZR&unit=KG&unit=HA&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&time=2010&time=2011&time=2012&time=2013&time=2014&time=2015&time=2016&time=2017&time=2018&time=2019&time=2020&time=2021&time=2022&time=2023&time=2024",
+      "rows": 795,
+      "updated": "2026-11-30T23:00:00+0100"
+    },
+    {
+      "dataset": "aei_pestuse",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/aei_pestuse?format=JSON&lang=EN&crops=F1250&crops=F2200&crops=F3200&crops=F3300&crops=F4100&crops=F4200&crops=F4300&crops=T1000&pesticid=F&pesticid=H&pesticid=I&pesticid=M&pesticid=PGR&pesticid=ZR&unit=KG&unit=HA&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&time=2010&time=2011&time=2012&time=2013&time=2014&time=2015&time=2016&time=2017&time=2018&time=2019&time=2020&time=2021&time=2022&time=2023&time=2024",
+      "rows": 298,
+      "updated": "2026-11-30T23:00:00+0100"
+    },
+    {
+      "dataset": "aei_pestuse",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/aei_pestuse?format=JSON&lang=EN&crops=T3000&crops=U1000&pesticid=F&pesticid=H&pesticid=I&pesticid=M&pesticid=PGR&pesticid=ZR&unit=KG&unit=HA&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&time=2010&time=2011&time=2012&time=2013&time=2014&time=2015&time=2016&time=2017&time=2018&time=2019&time=2020&time=2021&time=2022&time=2023&time=2024",
+      "rows": 25,
+      "updated": "2026-11-30T23:00:00+0100"
+    }
+  ]
+}

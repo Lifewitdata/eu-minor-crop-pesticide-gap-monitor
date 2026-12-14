@@ -1,0 +1,874 @@
+geo,country,crop_code,crop_name,crop_group,minor_major,year,total_kg_active_substance,pesticide_groups_reported,area_ha,yield_t_ha,kg_per_crop_ha,quality_flag
+AT,Austria,C1500,Grain maize and corn-cob-mix,Cereals,major,2012,385845.0,3,219700.0,10.7,1.7562357760582612,ok
+AT,Austria,C1500,Grain maize and corn-cob-mix,Cereals,major,2017,199470.0,5,209480.0,9.91,0.9522150085927058,ok
+AT,Austria,C1500,Grain maize and corn-cob-mix,Cereals,major,2024,218325.0,4,208020.0,9.9,1.049538505912893,ok
+AT,Austria,F1110,Apples,Fruit,minor,2012,248247.0,5,6050.0,,41.032561983471076,ok
+AT,Austria,F1110,Apples,Fruit,minor,2017,239840.0,5,6670.0,,35.95802098950525,ok
+AT,Austria,F1110,Apples,Fruit,minor,2024,240437.0,5,5980.0,,40.20685618729097,ok
+AT,Austria,I1120,Sunflower seed,Oilseeds,major,2017,33692.0,2,22020.0,2.36,1.530063578564941,ok
+AT,Austria,I1120,Sunflower seed,Oilseeds,major,2024,10697.0,2,22440.0,2.38,0.4766934046345811,ok
+AT,Austria,R1000,Potatoes (including seed potatoes),Root crops,major,2012,135586.0,4,21780.0,30.55,6.225252525252525,ok
+AT,Austria,R1000,Potatoes (including seed potatoes),Root crops,major,2017,186801.0,4,22990.0,28.42,8.125315354501957,ok
+AT,Austria,R1000,Potatoes (including seed potatoes),Root crops,major,2024,130434.0,4,21900.0,31.68,5.955890410958904,ok
+AT,Austria,R2000,Sugar beet (excluding seed),Root crops,major,2012,266825.0,4,49260.0,63.22,5.416666666666667,ok
+AT,Austria,R2000,Sugar beet (excluding seed),Root crops,major,2017,331353.0,4,42680.0,70.14,7.763659793814433,ok
+AT,Austria,R2000,Sugar beet (excluding seed),Root crops,major,2024,242575.0,4,43000.0,79.89,5.6412790697674415,ok
+BE,Belgium,C1100,Wheat and spelt,Cereals,major,2017,564946.0,6,197590.0,8.56,2.8591831570423603,ok
+BE,Belgium,C1300,Barley,Cereals,major,2017,103574.0,6,45290.0,8.34,2.286906601898874,ok
+BE,Belgium,C1300,Barley,Cereals,major,2021,66124.0,5,38250.0,7.85,1.7287320261437908,ok
+BE,Belgium,C1500,Grain maize and corn-cob-mix,Cereals,major,2017,67926.0,4,49000.0,10.28,1.3862448979591837,ok
+BE,Belgium,C1500,Grain maize and corn-cob-mix,Cereals,major,2021,61351.0,5,48220.0,9.33,1.272314392368312,ok
+BE,Belgium,I1110,Rape and turnip rape seeds,Oilseeds,major,2017,20129.0,6,10820.0,4.29,1.860351201478743,ok
+BE,Belgium,R1000,Potatoes (including seed potatoes),Root crops,major,2017,1700874.0,6,92850.0,47.57,18.318513731825526,ok
+BE,Belgium,R1000,Potatoes (including seed potatoes),Root crops,major,2021,1857962.0,6,89920.0,43.06,20.66238879003559,ok
+BE,Belgium,R2000,Sugar beet (excluding seed),Root crops,major,2017,413569.0,6,62470.0,95.11,6.620281735232912,ok
+BE,Belgium,R2000,Sugar beet (excluding seed),Root crops,major,2021,299838.0,6,55190.0,82.44,5.432832034788911,ok
+BG,Bulgaria,C1100,Wheat and spelt,Cereals,major,2018,748530.0,4,1212010.0,4.91,0.6175939142416317,ok
+BG,Bulgaria,C1100,Wheat and spelt,Cereals,major,2024,593540.0,4,1194510.0,5.93,0.49688993813362803,ok
+BG,Bulgaria,C1300,Barley,Cereals,major,2018,42896.0,4,103570.0,4.33,0.41417398860673943,ok
+BG,Bulgaria,C1300,Barley,Cereals,major,2024,62285.0,4,196380.0,5.61,0.31716569915470005,ok
+BG,Bulgaria,C1500,Grain maize and corn-cob-mix,Cereals,major,2018,233654.0,3,444620.0,7.92,0.5255139220008097,ok
+BG,Bulgaria,C1500,Grain maize and corn-cob-mix,Cereals,major,2024,271717.0,4,503030.0,3.25,0.5401606266027871,ok
+BG,Bulgaria,I1110,Rape and turnip rape seeds,Oilseeds,major,2018,135377.0,4,182620.0,2.59,0.741304347826087,ok
+BG,Bulgaria,I1110,Rape and turnip rape seeds,Oilseeds,major,2024,39752.0,4,64260.00000000001,2.49,0.6186118892001244,ok
+BG,Bulgaria,I1120,Sunflower seed,Oilseeds,major,2018,431608.0,3,788660.0,2.46,0.5472675170542439,ok
+BG,Bulgaria,I1120,Sunflower seed,Oilseeds,major,2024,383454.0,4,929150.0,1.77,0.41269332185330676,ok
+CY,Cyprus,C1300,Barley,Cereals,major,2014,10134.0,2,18940.0,0.15,0.5350580781414995,ok
+CY,Cyprus,C1300,Barley,Cereals,major,2018,11984.0,2,12800.0,0.62,0.93625,ok
+CY,Cyprus,C1300,Barley,Cereals,major,2022,18367.0,3,10680.0,2.29,1.719756554307116,ok
+CY,Cyprus,F1110,Apples,Fruit,minor,2013,1169.0,2,630.0,,1.8555555555555556,ok
+CY,Cyprus,F1110,Apples,Fruit,minor,2016,4550.0,3,530.0,,8.584905660377359,ok
+CY,Cyprus,F1110,Apples,Fruit,minor,2020,8541.0,3,410.0,,20.83170731707317,ok
+CY,Cyprus,F1110,Apples,Fruit,minor,2024,2892.0,4,380.0,,7.610526315789474,ok
+CY,Cyprus,F1120,Pears,Fruit,minor,2020,1535.0,3,70.0,,,area below 100 ha (rounding); intensity not computed
+CY,Cyprus,F1120,Pears,Fruit,minor,2024,467.0,4,80.0,,,area below 100 ha (rounding); intensity not computed
+CY,Cyprus,F1210,Peaches,Fruit,minor,2020,4562.0,3,230.0,,19.83478260869565,ok
+CY,Cyprus,F1210,Peaches,Fruit,minor,2024,968.0,4,270.0,,3.585185185185185,ok
+CY,Cyprus,F1230,Apricots,Fruit,minor,2016,1274.0,3,220.0,,5.790909090909091,ok
+CY,Cyprus,F1230,Apricots,Fruit,minor,2020,5350.0,3,200.0,,26.75,ok
+CY,Cyprus,F1230,Apricots,Fruit,minor,2024,695.0,4,200.0,,3.475,ok
+CY,Cyprus,F1240,Cherries,Fruit,minor,2016,826.0,3,210.0,,3.933333333333333,ok
+CY,Cyprus,F1240,Cherries,Fruit,minor,2020,1729.0,3,230.0,,7.517391304347826,ok
+CY,Cyprus,F1240,Cherries,Fruit,minor,2024,512.0,4,240.0,,2.1333333333333333,ok
+CY,Cyprus,F1250,Plums,Fruit,minor,2016,847.0,2,450.0,,1.8822222222222222,ok
+CY,Cyprus,F1250,Plums,Fruit,minor,2020,8799.0,3,430.0,,20.462790697674418,ok
+CY,Cyprus,F1250,Plums,Fruit,minor,2024,1330.0,4,360.0,,3.6944444444444446,ok
+CY,Cyprus,F2200,Kiwis,Fruit,minor,2020,24.0,2,0.0,,,area below 100 ha (rounding); intensity not computed
+CY,Cyprus,F4100,Walnuts,Nuts,minor,2020,956.0,3,220.0,,4.345454545454546,ok
+CY,Cyprus,F4100,Walnuts,Nuts,minor,2024,565.0,3,220.0,,2.5681818181818183,ok
+CY,Cyprus,F4200,Hazelnuts,Nuts,minor,2020,1.0,1,30.0,,,area below 100 ha (rounding); intensity not computed
+CY,Cyprus,F4200,Hazelnuts,Nuts,minor,2024,1.0,2,30.0,,,area below 100 ha (rounding); intensity not computed
+CY,Cyprus,F4300,Almonds,Nuts,major,2013,435.0,3,2730.0,,0.15934065934065933,ok
+CY,Cyprus,F4300,Almonds,Nuts,major,2016,545.0,2,2380.0,,0.22899159663865545,ok
+CY,Cyprus,F4300,Almonds,Nuts,major,2020,196.0,3,2380.0,,0.08235294117647059,ok
+CY,Cyprus,F4300,Almonds,Nuts,major,2024,472.0,3,1770.0,,0.26666666666666666,ok
+CY,Cyprus,P9000,"Other dry pulses and protein crops n.e.c. (lentils, chickpeas, vetches, etc.)",Pulses,major,2014,90.0,2,120.0,2.74,0.75,ok
+CY,Cyprus,P9000,"Other dry pulses and protein crops n.e.c. (lentils, chickpeas, vetches, etc.)",Pulses,major,2022,267.0,2,190.0,1.12,1.4052631578947368,ok
+CY,Cyprus,R1000,Potatoes (including seed potatoes),Root crops,major,2011,76315.0,3,5070.0,24.89,15.052268244575936,ok
+CY,Cyprus,R1000,Potatoes (including seed potatoes),Root crops,major,2019,73626.0,4,3880.0,21.14,18.97577319587629,ok
+CY,Cyprus,R1000,Potatoes (including seed potatoes),Root crops,major,2023,38615.0,3,3320.0,24.18,11.631024096385541,ok
+CY,Cyprus,S0000,Strawberries,Fruit,minor,2015,128.0,1,50.0,,,area below 100 ha (rounding); intensity not computed
+CY,Cyprus,S0000,Strawberries,Fruit,minor,2019,68.0,1,50.0,,,area below 100 ha (rounding); intensity not computed
+CY,Cyprus,S0000,Strawberries,Fruit,minor,2023,128.0,2,50.0,,,area below 100 ha (rounding); intensity not computed
+CY,Cyprus,T1000,Oranges,Citrus,minor,2013,47260.0,3,1210.0,,39.05785123966942,ok
+CY,Cyprus,T1000,Oranges,Citrus,minor,2016,2746.0,3,1300.0,,2.1123076923076924,ok
+CY,Cyprus,T1000,Oranges,Citrus,minor,2020,1198.0,4,1270.0,,0.9433070866141732,ok
+CY,Cyprus,T1000,Oranges,Citrus,minor,2024,1959.0,3,1120.0,,1.7491071428571427,ok
+CY,Cyprus,T3000,Lemons and acid limes,Citrus,minor,2013,7779.0,3,510.0,,15.25294117647059,ok
+CY,Cyprus,T3000,Lemons and acid limes,Citrus,minor,2016,5672.0,3,470.0,,12.068085106382979,ok
+CY,Cyprus,T3000,Lemons and acid limes,Citrus,minor,2020,1241.0,3,410.0,,3.026829268292683,ok
+CY,Cyprus,T3000,Lemons and acid limes,Citrus,minor,2024,1286.0,4,380.0,,3.3842105263157896,ok
+CY,Cyprus,V1100,Cauliflower and broccoli,Vegetables,minor,2015,84.0,3,30.0,,,area below 100 ha (rounding); intensity not computed
+CY,Cyprus,V1100,Cauliflower and broccoli,Vegetables,minor,2019,89.0,3,50.0,,,area below 100 ha (rounding); intensity not computed
+CY,Cyprus,V1100,Cauliflower and broccoli,Vegetables,minor,2023,83.0,3,70.0,,,area below 100 ha (rounding); intensity not computed
+CY,Cyprus,V1300,Cabbages,Vegetables,minor,2011,302.0,2,60.0,,,area below 100 ha (rounding); intensity not computed
+CY,Cyprus,V1300,Cabbages,Vegetables,minor,2015,151.0,3,80.0,,,area below 100 ha (rounding); intensity not computed
+CY,Cyprus,V1300,Cabbages,Vegetables,minor,2019,94.0,3,120.0,,0.7833333333333333,ok
+CY,Cyprus,V1300,Cabbages,Vegetables,minor,2023,85.0,3,100.0,,0.85,ok
+CY,Cyprus,V2300,Lettuces,Vegetables,minor,2015,171.0,2,150.0,,1.14,ok
+CY,Cyprus,V2300,Lettuces,Vegetables,minor,2019,74.0,1,170.0,,0.43529411764705883,ok
+CY,Cyprus,V2300,Lettuces,Vegetables,minor,2023,436.0,3,210.0,,2.0761904761904764,ok
+CY,Cyprus,V2500,Spinach,Vegetables,minor,2015,211.0,3,60.0,,,area below 100 ha (rounding); intensity not computed
+CY,Cyprus,V2500,Spinach,Vegetables,minor,2019,2.0,1,80.0,,,area below 100 ha (rounding); intensity not computed
+CY,Cyprus,V2500,Spinach,Vegetables,minor,2023,26.0,2,70.0,,,area below 100 ha (rounding); intensity not computed
+CY,Cyprus,V3100,Tomatoes,Vegetables,minor,2011,4791.0,3,200.0,,23.955,ok
+CY,Cyprus,V3100,Tomatoes,Vegetables,minor,2019,5461.0,4,280.0,,19.50357142857143,ok
+CY,Cyprus,V3100,Tomatoes,Vegetables,minor,2023,4390.0,3,270.0,,16.25925925925926,ok
+CY,Cyprus,V3200,Cucumbers,Vegetables,minor,2011,295.0,2,200.0,,1.475,ok
+CY,Cyprus,V3200,Cucumbers,Vegetables,minor,2015,70.0,3,200.0,,0.35,ok
+CY,Cyprus,V3200,Cucumbers,Vegetables,minor,2019,4244.0,4,160.0,,26.525,ok
+CY,Cyprus,V3200,Cucumbers,Vegetables,minor,2023,1217.0,2,210.0,,5.795238095238095,ok
+CY,Cyprus,V3410,Eggplants,Vegetables,minor,2015,27.0,3,30.0,,,area below 100 ha (rounding); intensity not computed
+CY,Cyprus,V3410,Eggplants,Vegetables,minor,2019,98.0,3,20.0,,,area below 100 ha (rounding); intensity not computed
+CY,Cyprus,V3410,Eggplants,Vegetables,minor,2023,77.0,2,30.0,,,area below 100 ha (rounding); intensity not computed
+CY,Cyprus,V3420,Courgettes and marrows,Vegetables,minor,2011,8.0,1,110.0,,0.07272727272727272,ok
+CY,Cyprus,V3420,Courgettes and marrows,Vegetables,minor,2015,103.0,3,130.0,,0.7923076923076923,ok
+CY,Cyprus,V3420,Courgettes and marrows,Vegetables,minor,2019,49.0,1,110.0,,0.44545454545454544,ok
+CY,Cyprus,V3420,Courgettes and marrows,Vegetables,minor,2023,552.0,3,120.0,,4.6,ok
+CY,Cyprus,V3600,Peppers (capsicum),Vegetables,minor,2011,394.0,2,20.0,,,area below 100 ha (rounding); intensity not computed
+CY,Cyprus,V3600,Peppers (capsicum),Vegetables,minor,2015,36.0,3,30.0,,,area below 100 ha (rounding); intensity not computed
+CY,Cyprus,V3600,Peppers (capsicum),Vegetables,minor,2019,313.0,3,30.0,,,area below 100 ha (rounding); intensity not computed
+CY,Cyprus,V3600,Peppers (capsicum),Vegetables,minor,2023,43.0,2,40.0,,,area below 100 ha (rounding); intensity not computed
+CY,Cyprus,V4100,Carrots,Vegetables,minor,2015,191.0,2,80.0,,,area below 100 ha (rounding); intensity not computed
+CY,Cyprus,V4100,Carrots,Vegetables,minor,2019,38.0,1,50.0,,,area below 100 ha (rounding); intensity not computed
+CY,Cyprus,V4100,Carrots,Vegetables,minor,2023,88.0,3,50.0,,,area below 100 ha (rounding); intensity not computed
+CY,Cyprus,V4210,Onions,Vegetables,minor,2011,1137.0,2,170.0,,6.688235294117647,ok
+CY,Cyprus,V4210,Onions,Vegetables,minor,2015,944.0,3,180.0,,5.2444444444444445,ok
+CY,Cyprus,V4210,Onions,Vegetables,minor,2019,134.0,2,150.0,,0.8933333333333333,ok
+CY,Cyprus,V4210,Onions,Vegetables,minor,2023,665.0,3,140.0,,4.75,ok
+CY,Cyprus,V4500,Radishes,Vegetables,minor,2011,29.0,2,10.0,,,area below 100 ha (rounding); intensity not computed
+CY,Cyprus,V4500,Radishes,Vegetables,minor,2019,2.0,1,0.0,,,area below 100 ha (rounding); intensity not computed
+CY,Cyprus,V4600,Garlic,Vegetables,minor,2015,12.0,3,0.0,,,area below 100 ha (rounding); intensity not computed
+CY,Cyprus,V5100,Fresh peas,Vegetables,minor,2011,128.0,2,70.0,,,area below 100 ha (rounding); intensity not computed
+CY,Cyprus,V5100,Fresh peas,Vegetables,minor,2015,36.0,1,60.0,,,area below 100 ha (rounding); intensity not computed
+CY,Cyprus,V5100,Fresh peas,Vegetables,minor,2019,1.0,1,50.0,,,area below 100 ha (rounding); intensity not computed
+CY,Cyprus,V5100,Fresh peas,Vegetables,minor,2023,10.0,2,30.0,,,area below 100 ha (rounding); intensity not computed
+CY,Cyprus,V5200,Fresh beans,Vegetables,minor,2011,120.0,3,150.0,,0.8,ok
+CY,Cyprus,V5200,Fresh beans,Vegetables,minor,2015,78.0,3,30.0,,,area below 100 ha (rounding); intensity not computed
+CY,Cyprus,V5200,Fresh beans,Vegetables,minor,2019,340.0,5,50.0,,,area below 100 ha (rounding); intensity not computed
+CZ,Czechia,C1500,Grain maize and corn-cob-mix,Cereals,major,2014,84489.0,4,98750.0,8.43,0.8555848101265823,ok
+CZ,Czechia,C1500,Grain maize and corn-cob-mix,Cereals,major,2019,59038.0,5,74830.0,8.29,0.7889616463985033,ok
+CZ,Czechia,C1500,Grain maize and corn-cob-mix,Cereals,major,2022,68443.0,6,80450.0,7.95,0.8507520198881293,ok
+CZ,Czechia,F1110,Apples,Fruit,minor,2014,157708.0,5,8960.0,,17.601339285714285,ok
+CZ,Czechia,F1110,Apples,Fruit,minor,2019,107699.0,5,7320.0,,14.712978142076503,ok
+CZ,Czechia,F1110,Apples,Fruit,minor,2022,91568.0,5,7010.0,,13.062482168330956,ok
+CZ,Czechia,I1120,Sunflower seed,Oilseeds,major,2014,32925.0,3,18610.0,2.27,1.7692101020956474,ok
+CZ,Czechia,I1120,Sunflower seed,Oilseeds,major,2019,13232.0,6,11830.0,2.44,1.1185122569737955,ok
+CZ,Czechia,I1120,Sunflower seed,Oilseeds,major,2022,27531.0,4,22490.0,2.65,1.224144064028457,ok
+CZ,Czechia,I4000,Hops,Industrial crops,minor,2014,86965.0,3,4460.0,1.39,19.498878923766817,ok
+CZ,Czechia,I4000,Hops,Industrial crops,minor,2019,43922.0,3,5000.0,1.43,8.7844,ok
+CZ,Czechia,I4000,Hops,Industrial crops,minor,2022,39938.0,3,4940.0,0.9,8.084615384615384,ok
+CZ,Czechia,P1100,Field peas,Pulses,major,2014,24375.0,3,14450.0,2.96,1.6868512110726643,ok
+CZ,Czechia,P1100,Field peas,Pulses,major,2019,33677.0,5,28780.0,2.34,1.1701528839471855,ok
+CZ,Czechia,P1100,Field peas,Pulses,major,2022,36128.0,4,40630.0,2.83,0.8891951759783411,ok
+CZ,Czechia,R1000,Potatoes (including seed potatoes),Root crops,major,2014,102790.0,6,23990.0,29.07,4.284701959149646,ok
+CZ,Czechia,R1000,Potatoes (including seed potatoes),Root crops,major,2019,113230.0,6,22890.0,27.19,4.946701616426387,ok
+CZ,Czechia,R1000,Potatoes (including seed potatoes),Root crops,major,2022,74645.0,5,21680.0,30.22,3.4430350553505535,ok
+CZ,Czechia,R2000,Sugar beet (excluding seed),Root crops,major,2014,243794.0,5,62960.0,70.28,3.8722045743329097,ok
+CZ,Czechia,R2000,Sugar beet (excluding seed),Root crops,major,2019,239249.0,6,59210.0,61.84,4.040685694983956,ok
+CZ,Czechia,R2000,Sugar beet (excluding seed),Root crops,major,2022,149954.0,5,58240.0,69.64,2.5747596153846155,ok
+CZ,Czechia,S0000,Strawberries,Fruit,minor,2022,543.0,5,440.0,,1.2340909090909091,ok
+CZ,Czechia,V1300,Cabbages,Vegetables,minor,2022,1251.0,4,1000.0,,1.251,ok
+CZ,Czechia,V3100,Tomatoes,Vegetables,minor,2022,117.0,3,130.0,,0.9,ok
+CZ,Czechia,V4100,Carrots,Vegetables,minor,2022,3037.0,4,880.0,,3.4511363636363637,ok
+CZ,Czechia,V4210,Onions,Vegetables,minor,2022,8911.0,4,1680.0,,5.304166666666666,ok
+CZ,Czechia,W1000,Grapes,Permanent crops,major,2019,262338.0,5,16079.999999999998,,16.314552238805973,ok
+DE,Germany,F1110,Apples,Fruit,minor,2014,1323267.0,5,31740.0,,41.69083175803403,ok
+DE,Germany,F1110,Apples,Fruit,minor,2018,1045531.0,5,33980.0,,30.769011183048853,ok
+DE,Germany,I4000,Hops,Industrial crops,minor,2014,170958.0,3,17300.0,2.22,9.881965317919075,ok
+DE,Germany,I4000,Hops,Industrial crops,minor,2018,297830.0,3,20500.0,2.03,14.528292682926828,ok
+DE,Germany,I4000,Hops,Industrial crops,minor,2023,286508.0,2,20900.0,1.98,13.708516746411483,ok
+DE,Germany,R1000,Potatoes (including seed potatoes),Root crops,major,2014,2117180.0,4,244800.0,47.42,8.64861111111111,ok
+DE,Germany,R1000,Potatoes (including seed potatoes),Root crops,major,2018,2192748.0,4,252200.0,35.38,8.694480570975417,ok
+DE,Germany,R1000,Potatoes (including seed potatoes),Root crops,major,2023,823055.0,2,264700.0,43.85,3.109387986399698,ok
+DE,Germany,R2000,Sugar beet (excluding seed),Root crops,major,2014,1806665.0,5,372500.0,79.86,4.850107382550336,ok
+DE,Germany,R2000,Sugar beet (excluding seed),Root crops,major,2018,1872558.0,3,413900.0,63.28,4.524179753563662,ok
+DE,Germany,R2000,Sugar beet (excluding seed),Root crops,major,2023,219299.0,2,395800.0,79.73,0.5540651844365841,ok
+DK,Denmark,F1110,Apples,Fruit,minor,2017,7969.0,5,1280.0,,6.22578125,ok
+DK,Denmark,F1110,Apples,Fruit,minor,2022,3869.0,5,1520.0,,2.545394736842105,ok
+DK,Denmark,R1000,Potatoes (including seed potatoes),Root crops,major,2014,226599.0,3,41500.0,43.12,5.46021686746988,ok
+DK,Denmark,R1000,Potatoes (including seed potatoes),Root crops,major,2017,177094.0,3,49700.0,43.68,3.563259557344064,ok
+DK,Denmark,R1000,Potatoes (including seed potatoes),Root crops,major,2022,203199.0,5,59200.0,44.22,3.4324155405405405,ok
+DK,Denmark,S0000,Strawberries,Fruit,minor,2017,3028.0,4,1160.0,,2.610344827586207,ok
+DK,Denmark,S0000,Strawberries,Fruit,minor,2022,1907.0,4,860.0,,2.2174418604651165,ok
+DK,Denmark,V1300,Cabbages,Vegetables,minor,2017,1547.0,5,890.0,,1.7382022471910112,ok
+DK,Denmark,V1300,Cabbages,Vegetables,minor,2022,1089.0,5,610.0,,1.7852459016393443,ok
+DK,Denmark,V4100,Carrots,Vegetables,minor,2017,1492.0,3,2190.0,,0.6812785388127854,ok
+DK,Denmark,V4100,Carrots,Vegetables,minor,2022,1360.0,3,2080.0,,0.6538461538461539,ok
+DK,Denmark,V4210,Onions,Vegetables,minor,2017,11392.0,4,1440.0,,7.911111111111111,ok
+DK,Denmark,V4210,Onions,Vegetables,minor,2022,7142.0,5,1370.0,,5.213138686131387,ok
+EE,Estonia,F1110,Apples,Fruit,minor,2014,213.0,3,900.0,,0.23666666666666666,ok
+EE,Estonia,F1110,Apples,Fruit,minor,2015,154.0,3,600.0,,0.25666666666666665,ok
+EE,Estonia,F1110,Apples,Fruit,minor,2020,11.0,3,620.0,,0.017741935483870968,ok
+EE,Estonia,F1250,Plums,Fruit,minor,2014,27.0,3,0.0,,,area below 100 ha (rounding); intensity not computed
+EE,Estonia,F1250,Plums,Fruit,minor,2015,7.0,3,0.0,,,area below 100 ha (rounding); intensity not computed
+EE,Estonia,F1250,Plums,Fruit,minor,2020,10.0,2,20.0,,,area below 100 ha (rounding); intensity not computed
+EE,Estonia,F3200,Raspberries,Fruit,minor,2014,0.0,3,100.0,,0.0,ok
+EE,Estonia,F3200,Raspberries,Fruit,minor,2015,1.0,2,0.0,,,area below 100 ha (rounding); intensity not computed
+EE,Estonia,F3200,Raspberries,Fruit,minor,2020,11.0,3,100.0,,0.11,ok
+EE,Estonia,I5000,"Aromatic, medicinal and culinary plants",Industrial crops,minor,2014,237.0,2,500.0,,0.474,ok
+EE,Estonia,I5000,"Aromatic, medicinal and culinary plants",Industrial crops,minor,2020,9.0,1,2860.0,,0.003146853146853147,ok
+EE,Estonia,P1100,Field peas,Pulses,major,2014,5233.0,3,16500.0,2.07,0.31715151515151513,ok
+EE,Estonia,P1100,Field peas,Pulses,major,2015,9825.0,3,22100.0,2.64,0.4445701357466063,ok
+EE,Estonia,P1100,Field peas,Pulses,major,2020,33022.0,4,35640.0,2.28,0.9265432098765433,ok
+EE,Estonia,P1200,Broad and field beans,Pulses,minor,2015,5763.0,3,9200.0,3.03,0.6264130434782609,ok
+EE,Estonia,P1200,Broad and field beans,Pulses,minor,2020,17792.0,3,13830.0,2.83,1.2864786695589299,ok
+EE,Estonia,P9000,"Other dry pulses and protein crops n.e.c. (lentils, chickpeas, vetches, etc.)",Pulses,major,2014,2734.0,3,0.0,,,area below 100 ha (rounding); intensity not computed
+EE,Estonia,P9000,"Other dry pulses and protein crops n.e.c. (lentils, chickpeas, vetches, etc.)",Pulses,major,2015,3.0,1,0.0,,,area below 100 ha (rounding); intensity not computed
+EE,Estonia,R1000,Potatoes (including seed potatoes),Root crops,major,2014,5797.0,3,4400.0,19.66,1.3175,ok
+EE,Estonia,R1000,Potatoes (including seed potatoes),Root crops,major,2015,4758.0,3,3800.0,21.12,1.2521052631578948,ok
+EE,Estonia,R1000,Potatoes (including seed potatoes),Root crops,major,2020,7241.0,3,3380.0,26.16,2.1423076923076922,ok
+EE,Estonia,S0000,Strawberries,Fruit,minor,2014,53.0,3,400.0,,0.1325,ok
+EE,Estonia,S0000,Strawberries,Fruit,minor,2015,182.0,3,500.0,,0.364,ok
+EE,Estonia,S0000,Strawberries,Fruit,minor,2020,145.0,3,660.0,,0.2196969696969697,ok
+EE,Estonia,V1300,Cabbages,Vegetables,minor,2014,372.0,3,300.0,,1.24,ok
+EE,Estonia,V1300,Cabbages,Vegetables,minor,2015,198.0,3,300.0,,0.66,ok
+EE,Estonia,V1300,Cabbages,Vegetables,minor,2020,613.0,3,,,,no crop area reported
+EE,Estonia,V3200,Cucumbers,Vegetables,minor,2014,22.0,2,100.0,,0.22,ok
+EE,Estonia,V3200,Cucumbers,Vegetables,minor,2015,22.0,2,100.0,,0.22,ok
+EE,Estonia,V3200,Cucumbers,Vegetables,minor,2020,6.0,1,90.0,,,area below 100 ha (rounding); intensity not computed
+EE,Estonia,V4100,Carrots,Vegetables,minor,2014,998.0,3,400.0,,2.495,ok
+EE,Estonia,V4100,Carrots,Vegetables,minor,2015,777.0,3,300.0,,2.59,ok
+EE,Estonia,V4100,Carrots,Vegetables,minor,2020,936.0,3,430.0,,2.1767441860465118,ok
+EE,Estonia,V4210,Onions,Vegetables,minor,2014,28.0,3,0.0,,,area below 100 ha (rounding); intensity not computed
+EE,Estonia,V4210,Onions,Vegetables,minor,2015,3.0,1,0.0,,,area below 100 ha (rounding); intensity not computed
+EE,Estonia,V4600,Garlic,Vegetables,minor,2014,0.0,1,0.0,,,area below 100 ha (rounding); intensity not computed
+EE,Estonia,V4600,Garlic,Vegetables,minor,2015,0.0,1,0.0,,,area below 100 ha (rounding); intensity not computed
+EE,Estonia,V4600,Garlic,Vegetables,minor,2020,6.0,1,70.0,,,area below 100 ha (rounding); intensity not computed
+EE,Estonia,V5100,Fresh peas,Vegetables,minor,2014,97.0,2,300.0,,0.3233333333333333,ok
+EE,Estonia,V5100,Fresh peas,Vegetables,minor,2015,134.0,1,500.0,,0.268,ok
+EE,Estonia,V5100,Fresh peas,Vegetables,minor,2020,129.0,1,310.0,,0.4161290322580645,ok
+EL,Greece,C1500,Grain maize and corn-cob-mix,Cereals,major,2019,52809.0,2,115500.0,10.68,0.4572207792207792,ok
+EL,Greece,C1500,Grain maize and corn-cob-mix,Cereals,major,2024,61688.0,3,99240.0,9.67,0.6216041918581218,ok
+EL,Greece,F1110,Apples,Fruit,minor,2014,137244.0,6,12260.0,,11.194453507340945,ok
+EL,Greece,F1110,Apples,Fruit,minor,2019,99409.0,2,9820.0,,10.123116089613035,ok
+EL,Greece,F1110,Apples,Fruit,minor,2024,127295.0,3,9100.0,,13.988461538461538,ok
+EL,Greece,F1210,Peaches,Fruit,minor,2019,61678.0,1,33610.0,,1.8351085986313598,ok
+EL,Greece,F1210,Peaches,Fruit,minor,2024,432099.0,3,25650.0,,16.845964912280703,ok
+EL,Greece,O1000,Olives,Permanent crops,major,2014,27373.0,5,939660.0,,0.02913074942000298,ok
+EL,Greece,O1000,Olives,Permanent crops,major,2019,501031.0,2,903080.0,,0.5548024538246888,ok
+EL,Greece,O1000,Olives,Permanent crops,major,2024,430392.0,3,848400.0,,0.5072984441301273,ok
+EL,Greece,R1000,Potatoes (including seed potatoes),Root crops,major,2019,26226.0,1,15950.0,29.47,1.6442633228840124,ok
+EL,Greece,R1000,Potatoes (including seed potatoes),Root crops,major,2024,81688.0,3,10540.0,31.59,7.750284629981024,ok
+EL,Greece,T1000,Oranges,Citrus,minor,2019,156304.0,2,30320.0,,5.155145118733509,ok
+EL,Greece,T1000,Oranges,Citrus,minor,2024,155757.0,4,28210.0,,5.521339950372209,ok
+EL,Greece,W1000,Grapes,Permanent crops,major,2019,516746.0,2,101850.0,,5.073598429062346,ok
+EL,Greece,W1000,Grapes,Permanent crops,major,2024,325150.0,4,83560.0,,3.891215892771661,ok
+ES,Spain,C1300,Barley,Cereals,major,2019,1427314.9,6,2693510.0,2.88,0.5299088921147499,ok
+ES,Spain,C1300,Barley,Cereals,major,2024,1844232.0,5,2264270.0,3.29,0.8144929712445954,ok
+ES,Spain,C1500,Grain maize and corn-cob-mix,Cereals,major,2024,293864.0,4,288900.0,12.12,1.0171824160609206,ok
+ES,Spain,F1110,Apples,Fruit,minor,2019,186415.0,5,27590.0,,6.756614715476622,ok
+ES,Spain,F1110,Apples,Fruit,minor,2024,299810.0,5,25810.0,,11.616040294459513,ok
+ES,Spain,F1120,Pears,Fruit,minor,2019,225242.3,5,19240.0,,11.70698024948025,ok
+ES,Spain,F1210,Peaches,Fruit,minor,2019,767441.6000000001,6,44260.0,,17.339394487121556,ok
+ES,Spain,F1230,Apricots,Fruit,minor,2019,165251.9,6,18280.0,,9.04003829321663,ok
+ES,Spain,F1250,Plums,Fruit,minor,2019,167987.09999999998,6,13130.0,,12.794143183549123,ok
+ES,Spain,F4100,Walnuts,Nuts,minor,2019,26205.0,4,8180.0,,3.2035452322738385,ok
+ES,Spain,F4300,Almonds,Nuts,major,2019,1936989.5999999999,5,586990.0,,3.299868140854188,ok
+ES,Spain,I1110,Rape and turnip rape seeds,Oilseeds,major,2024,69809.0,5,98430.0,2.28,0.7092248298283044,ok
+ES,Spain,I1120,Sunflower seed,Oilseeds,major,2019,484851.3,4,701770.0,1.11,0.6908977300255069,ok
+ES,Spain,I1120,Sunflower seed,Oilseeds,major,2024,582435.0,4,754430.0,1.1,0.7720199355805045,ok
+ES,Spain,O1000,Olives,Permanent crops,major,2024,5131744.0,6,2544580.0,,2.0167351783005447,ok
+ES,Spain,R1000,Potatoes (including seed potatoes),Root crops,major,2019,331928.5,5,66650.0,33.9,4.980172543135784,ok
+ES,Spain,R1000,Potatoes (including seed potatoes),Root crops,major,2024,392809.0,6,61390.0,32.11,6.39858283107998,ok
+ES,Spain,R2000,Sugar beet (excluding seed),Root crops,major,2024,237688.0,5,45690.0,77.08,5.202188662727074,ok
+ES,Spain,S0000,Strawberries,Fruit,minor,2024,331615.0,6,7000.0,,47.37357142857143,ok
+ES,Spain,T1000,Oranges,Citrus,minor,2019,644092.2000000001,6,131370.0,,4.902886503767984,ok
+ES,Spain,T1000,Oranges,Citrus,minor,2024,1640839.0,6,135020.0,,12.15256258332099,ok
+ES,Spain,V1100,Cauliflower and broccoli,Vegetables,minor,2019,68363.3,6,39540.0,,1.7289656044511887,ok
+ES,Spain,V1300,Cabbages,Vegetables,minor,2024,2312.0,4,4690.0,,0.4929637526652452,ok
+ES,Spain,V2300,Lettuces,Vegetables,minor,2019,534700.2999999999,6,35170.0,,15.2033067955644,ok
+ES,Spain,V2500,Spinach,Vegetables,minor,2019,12.0,1,4300.0,,0.0027906976744186047,ok
+ES,Spain,V3100,Tomatoes,Vegetables,minor,2019,588429.7,5,56940.0,,10.334206181945907,ok
+ES,Spain,V3100,Tomatoes,Vegetables,minor,2024,424322.0,6,55480.0,,7.648197548666186,ok
+ES,Spain,V3600,Peppers (capsicum),Vegetables,minor,2019,750308.5,6,21430.0,,35.01206252916472,ok
+ES,Spain,V4100,Carrots,Vegetables,minor,2024,21543.0,4,7500.0,,2.8724,ok
+ES,Spain,V4210,Onions,Vegetables,minor,2019,63910.6,5,26520.0,,2.4099019607843135,ok
+ES,Spain,V4210,Onions,Vegetables,minor,2024,67302.0,4,25730.0,,2.6157015157403807,ok
+ES,Spain,V4600,Garlic,Vegetables,minor,2019,30867.8,4,27350.0,,1.1286215722120658,ok
+ES,Spain,V5100,Fresh peas,Vegetables,minor,2019,11191.6,5,16690.0,,0.670557219892151,ok
+FI,Finland,F1110,Apples,Fruit,minor,2013,2141.0,5,590.0,,3.628813559322034,ok
+FI,Finland,F1110,Apples,Fruit,minor,2018,1948.0,4,630.0,,3.092063492063492,ok
+FI,Finland,F1110,Apples,Fruit,minor,2024,2700.0,5,630.0,,4.285714285714286,ok
+FI,Finland,I1110,Rape and turnip rape seeds,Oilseeds,major,2013,30916.0,2,52700.0,1.53,0.5866413662239089,ok
+FI,Finland,I5000,"Aromatic, medicinal and culinary plants",Industrial crops,minor,2018,18057.0,3,15700.0,0.81,1.1501273885350318,ok
+FI,Finland,I5000,"Aromatic, medicinal and culinary plants",Industrial crops,minor,2024,19881.0,3,8900.0,0.99,2.2338202247191012,ok
+FI,Finland,P1100,Field peas,Pulses,major,2024,36546.0,4,37400.0,2.76,0.9771657754010695,ok
+FI,Finland,P1200,Broad and field beans,Pulses,minor,2018,7846.0,3,16100.000000000002,1.5,0.4873291925465838,ok
+FI,Finland,P1200,Broad and field beans,Pulses,minor,2024,5029.0,2,5800.0,2.35,0.8670689655172413,ok
+FI,Finland,R1000,Potatoes (including seed potatoes),Root crops,major,2013,36455.0,3,22100.0,28.12,1.649547511312217,ok
+FI,Finland,R2000,Sugar beet (excluding seed),Root crops,major,2013,31868.0,3,12000.0,40.19,2.655666666666667,ok
+FI,Finland,R2000,Sugar beet (excluding seed),Root crops,major,2018,28571.0,3,9800.0,36.27,2.915408163265306,ok
+FI,Finland,R2000,Sugar beet (excluding seed),Root crops,major,2024,20287.0,4,14000.0,47.58,1.4490714285714286,ok
+FI,Finland,S0000,Strawberries,Fruit,minor,2013,7534.0,4,3080.0,,2.446103896103896,ok
+FI,Finland,S0000,Strawberries,Fruit,minor,2018,5744.0,5,10160.0,,0.5653543307086614,ok
+FI,Finland,S0000,Strawberries,Fruit,minor,2024,4959.0,5,3490.0,,1.420916905444126,ok
+FI,Finland,V1300,Cabbages,Vegetables,minor,2013,861.0,4,560.0,,1.5375,ok
+FI,Finland,V4100,Carrots,Vegetables,minor,2013,2648.0,2,1590.0,,1.6654088050314466,ok
+FI,Finland,V4100,Carrots,Vegetables,minor,2018,2867.0,3,1840.0,,1.5581521739130435,ok
+FI,Finland,V4100,Carrots,Vegetables,minor,2024,2358.0,3,1750.0,,1.3474285714285714,ok
+FI,Finland,V4210,Onions,Vegetables,minor,2013,4219.0,4,1120.0,,3.7669642857142858,ok
+FI,Finland,V4210,Onions,Vegetables,minor,2018,3462.0,4,1260.0,,2.7476190476190476,ok
+FI,Finland,V4210,Onions,Vegetables,minor,2024,3581.0,3,1210.0,,2.959504132231405,ok
+FI,Finland,V5100,Fresh peas,Vegetables,minor,2013,2905.0,2,2780.0,,1.0449640287769784,ok
+FI,Finland,V5100,Fresh peas,Vegetables,minor,2018,2343.0,3,4720.0,,0.49639830508474575,ok
+FI,Finland,V5100,Fresh peas,Vegetables,minor,2024,5073.0,3,3930.0,,1.2908396946564886,ok
+FR,France,C1300,Barley,Cereals,major,2011,3072281.0,6,1544630.0,5.61,1.9890077235324966,ok
+FR,France,C1300,Barley,Cereals,major,2017,3802331.0,5,1904920.0,6.28,1.9960581021775192,ok
+FR,France,C1500,Grain maize and corn-cob-mix,Cereals,major,2011,2076721.0,6,1614280.0,9.94,1.2864688901553634,ok
+FR,France,C1500,Grain maize and corn-cob-mix,Cereals,major,2017,1643642.0,6,1451460.0,10.0,1.1324059912088518,ok
+FR,France,C1500,Grain maize and corn-cob-mix,Cereals,major,2021,1743737.0,5,1549520.0,9.91,1.1253401053229388,ok
+FR,France,F1110,Apples,Fruit,minor,2011,172144.0,5,53290.0,,3.230324638769,ok
+FR,France,F1110,Apples,Fruit,minor,2015,1782784.0,5,51990.0,,34.29090209655703,ok
+FR,France,F1110,Apples,Fruit,minor,2018,2020468.0,6,54020.0,,37.402221399481675,ok
+FR,France,F1110,Apples,Fruit,minor,2024,2861290.0,6,52760.0,,54.23218347232752,ok
+FR,France,F1210,Peaches,Fruit,minor,2012,25690.0,6,6160.0,,4.170454545454546,ok
+FR,France,F1230,Apricots,Fruit,minor,2012,26868.0,4,12740.0,,2.10894819466248,ok
+FR,France,F1230,Apricots,Fruit,minor,2015,159957.0,5,11900.0,,13.441764705882353,ok
+FR,France,F1230,Apricots,Fruit,minor,2018,160822.0,4,12110.0,,13.280099091659785,ok
+FR,France,F1230,Apricots,Fruit,minor,2024,151132.0,5,10500.0,,14.39352380952381,ok
+FR,France,F1240,Cherries,Fruit,minor,2012,24131.0,5,8470.0,,2.8489964580873672,ok
+FR,France,F1240,Cherries,Fruit,minor,2015,94999.0,4,7900.0,,12.025189873417721,ok
+FR,France,F1240,Cherries,Fruit,minor,2018,142583.0,5,7710.0,,18.49325551232166,ok
+FR,France,F1240,Cherries,Fruit,minor,2024,133553.0,5,6900.0,,19.35550724637681,ok
+FR,France,F1250,Plums,Fruit,minor,2012,62223.0,5,17510.0,,3.5535693889206166,ok
+FR,France,F1250,Plums,Fruit,minor,2015,301503.0,5,15360.0,,19.6291015625,ok
+FR,France,F1250,Plums,Fruit,minor,2018,256465.0,5,15080.0,,17.006962864721487,ok
+FR,France,F1250,Plums,Fruit,minor,2024,307453.0,5,15330.0,,20.055642530984997,ok
+FR,France,I1110,Rape and turnip rape seeds,Oilseeds,major,2011,3480366.0,6,1555610.0,3.45,2.237299837362835,ok
+FR,France,I1110,Rape and turnip rape seeds,Oilseeds,major,2017,3075720.0,6,1401440.0,3.79,2.1946854663774404,ok
+FR,France,I1110,Rape and turnip rape seeds,Oilseeds,major,2021,1981049.0,5,980130.0,3.37,2.021210451674778,ok
+FR,France,I1120,Sunflower seed,Oilseeds,major,2011,1437017.0,6,740710.0,2.53,1.940053462218682,ok
+FR,France,I1120,Sunflower seed,Oilseeds,major,2017,1034981.0,4,584810.0,2.73,1.7697730886954737,ok
+FR,France,I1120,Sunflower seed,Oilseeds,major,2021,1254053.0,5,698360.0,2.74,1.7957113809496534,ok
+FR,France,O1000,Olives,Permanent crops,major,2024,241318.0,4,16309.999999999998,,14.795708154506439,ok
+FR,France,P1100,Field peas,Pulses,major,2011,503160.0,6,184500.0,3.5,2.7271544715447154,ok
+FR,France,P1100,Field peas,Pulses,major,2017,527600.0,5,222770.0,3.41,2.3683619877003186,ok
+FR,France,P1100,Field peas,Pulses,major,2021,374196.0,5,244980.0,2.98,1.5274553024736712,ok
+FR,France,P1200,Broad and field beans,Pulses,minor,2017,144513.0,5,77440.0,2.56,1.8661286157024792,ok
+FR,France,P1200,Broad and field beans,Pulses,minor,2021,112554.0,5,78000.0,2.36,1.443,ok
+FR,France,R1000,Potatoes (including seed potatoes),Root crops,major,2011,3396714.0,5,158920.0,46.9,21.373735212685627,ok
+FR,France,R1000,Potatoes (including seed potatoes),Root crops,major,2017,3601050.0,6,196330.0,44.05,18.34182244180716,ok
+FR,France,R1000,Potatoes (including seed potatoes),Root crops,major,2021,3915167.0,6,211330.0,42.49,18.526319027113992,ok
+FR,France,R2000,Sugar beet (excluding seed),Root crops,major,2011,2121092.0,6,391130.0,97.0,5.422984685398717,ok
+FR,France,R2000,Sugar beet (excluding seed),Root crops,major,2017,1797870.0,4,485980.0,95.27,3.699473229351002,ok
+FR,France,R2000,Sugar beet (excluding seed),Root crops,major,2021,1509451.0,5,407890.0,84.25,3.700632523474466,ok
+FR,France,S0000,Strawberries,Fruit,minor,2013,8428.0,5,3370.0,,2.5008902077151336,ok
+FR,France,S0000,Strawberries,Fruit,minor,2022,12908.0,4,3880.0,,3.3268041237113404,ok
+FR,France,V1100,Cauliflower and broccoli,Vegetables,minor,2013,417.0,5,19890.0,,0.020965309200603317,ok
+FR,France,V2100,Leeks,Vegetables,minor,2013,2369.0,4,5420.0,,0.4370848708487085,ok
+FR,France,V2100,Leeks,Vegetables,minor,2018,15283.0,4,5500.0,,2.7787272727272727,ok
+FR,France,V2300,Lettuces,Vegetables,minor,2013,22038.0,5,9430.0,,2.3370095440084837,ok
+FR,France,V2300,Lettuces,Vegetables,minor,2018,391729.0,5,8220.0,,47.65559610705596,ok
+FR,France,V3100,Tomatoes,Vegetables,minor,2013,11750.0,6,5680.0,,2.068661971830986,ok
+FR,France,V3100,Tomatoes,Vegetables,minor,2018,45574.0,5,5930.0,,7.685328836424958,ok
+FR,France,V3100,Tomatoes,Vegetables,minor,2022,26181.0,5,5870.0,,4.460136286201022,ok
+FR,France,V4100,Carrots,Vegetables,minor,2013,25108.0,5,12450.0,,2.016706827309237,ok
+FR,France,V4100,Carrots,Vegetables,minor,2018,297452.0,6,13830.0,,21.50773680404917,ok
+FR,France,V4100,Carrots,Vegetables,minor,2022,65835.0,4,14810.0,,4.445307224848076,ok
+FR,France,V4210,Onions,Vegetables,minor,2022,93194.0,5,16940.0,,5.501416765053128,ok
+HR,Croatia,C1500,Grain maize and corn-cob-mix,Cereals,major,2019,159634.0,2,255890.0,9.01,0.6238383680487709,ok
+HR,Croatia,C1500,Grain maize and corn-cob-mix,Cereals,major,2022,176932.0,2,268050.0,6.13,0.6600708822980788,ok
+HR,Croatia,I1120,Sunflower seed,Oilseeds,major,2019,33160.0,3,35980.0,3.02,0.9216231239577543,ok
+HR,Croatia,I1120,Sunflower seed,Oilseeds,major,2022,34232.0,3,51110.0,2.99,0.6697710819800431,ok
+HR,Croatia,O1000,Olives,Permanent crops,major,2019,99201.0,3,18610.0,,5.33052122514777,ok
+HR,Croatia,O1000,Olives,Permanent crops,major,2022,71014.0,3,19900.0,,3.5685427135678394,ok
+HR,Croatia,R1000,Potatoes (including seed potatoes),Root crops,major,2014,44084.0,3,10310.0,15.6,4.275848690591658,ok
+HR,Croatia,R1000,Potatoes (including seed potatoes),Root crops,major,2019,46504.0,3,9390.0,18.45,4.952502662406816,ok
+HR,Croatia,R1000,Potatoes (including seed potatoes),Root crops,major,2022,38199.0,3,7370.0,14.03,5.183039348710991,ok
+HR,Croatia,R2000,Sugar beet (excluding seed),Root crops,major,2019,35002.0,3,11580.0,61.2,3.0226252158894646,ok
+HR,Croatia,R2000,Sugar beet (excluding seed),Root crops,major,2022,40580.0,3,8890.0,64.37,4.564679415073116,ok
+HR,Croatia,V1300,Cabbages,Vegetables,minor,2019,4052.0,2,1460.0,,2.7753424657534245,ok
+HR,Croatia,V1300,Cabbages,Vegetables,minor,2022,3535.0,2,1200.0,,2.9458333333333333,ok
+HR,Croatia,W1000,Grapes,Permanent crops,major,2019,461818.0,3,19820.0,,23.300605449041374,ok
+HR,Croatia,W1000,Grapes,Permanent crops,major,2022,387616.0,3,20600.0,,18.81631067961165,ok
+HU,Hungary,C1500,Grain maize and corn-cob-mix,Cereals,major,2014,1239465.0,5,1191420.0,7.77,1.040325829682228,ok
+HU,Hungary,C1500,Grain maize and corn-cob-mix,Cereals,major,2019,1018646.0,6,1027589.9999999999,8.01,0.9912961395108946,ok
+HU,Hungary,C1500,Grain maize and corn-cob-mix,Cereals,major,2024,768769.0,6,883060.0,6.0,0.8705739134373656,ok
+HU,Hungary,F1110,Apples,Fruit,minor,2014,571630.0,5,33260.0,,17.186710763680097,ok
+HU,Hungary,F1110,Apples,Fruit,minor,2019,689834.0,5,30970.0,,22.274265418146594,ok
+HU,Hungary,F1110,Apples,Fruit,minor,2024,323345.0,5,22560.0,,14.332668439716311,ok
+HU,Hungary,I1110,Rape and turnip rape seeds,Oilseeds,major,2014,426957.0,6,213720.0,3.27,1.9977400336889388,ok
+HU,Hungary,I1110,Rape and turnip rape seeds,Oilseeds,major,2019,548382.0,6,300600.0,3.03,1.8242914171656686,ok
+HU,Hungary,I1110,Rape and turnip rape seeds,Oilseeds,major,2024,238438.0,6,172430.0,2.61,1.382810415820913,ok
+HU,Hungary,I1120,Sunflower seed,Oilseeds,major,2014,1062815.0,5,593730.0,2.69,1.79006450743604,ok
+HU,Hungary,I1120,Sunflower seed,Oilseeds,major,2019,965158.0,6,564110.0,3.03,1.7109393557994008,ok
+HU,Hungary,I1120,Sunflower seed,Oilseeds,major,2024,763190.0,6,674130.0,2.67,1.1321110171628617,ok
+HU,Hungary,W1000,Grapes,Permanent crops,major,2014,1172020.0,5,70720.0,,16.572680995475114,ok
+HU,Hungary,W1000,Grapes,Permanent crops,major,2019,1022879.0,6,64920.0,,15.755991990141712,ok
+HU,Hungary,W1000,Grapes,Permanent crops,major,2024,841131.0,5,58420.0,,14.397997261211914,ok
+IE,Ireland,C1100,Wheat and spelt,Cereals,major,2012,469429.0,5,98030.0,6.67,4.788625930837498,ok
+IE,Ireland,C1300,Barley,Cereals,major,2012,448101.0,4,192770.0,6.15,2.324537013020698,ok
+IE,Ireland,F1110,Apples,Fruit,minor,2014,8430.0,4,640.0,,13.171875,ok
+IE,Ireland,F1120,Pears,Fruit,minor,2014,3.0,1,0.0,,,area below 100 ha (rounding); intensity not computed
+IE,Ireland,F1240,Cherries,Fruit,minor,2014,5.0,3,0.0,,,area below 100 ha (rounding); intensity not computed
+IE,Ireland,F1250,Plums,Fruit,minor,2014,2.0,2,0.0,,,area below 100 ha (rounding); intensity not computed
+IE,Ireland,F3200,Raspberries,Fruit,minor,2014,72.0,3,20.0,,,area below 100 ha (rounding); intensity not computed
+IE,Ireland,F3200,Raspberries,Fruit,minor,2018,36.0,3,20.0,,,area below 100 ha (rounding); intensity not computed
+IE,Ireland,F3300,Blueberries,Fruit,minor,2014,12.0,3,0.0,,,area below 100 ha (rounding); intensity not computed
+IE,Ireland,P1100,Field peas,Pulses,major,2012,917.0,3,710.0,3.87,1.291549295774648,ok
+IE,Ireland,P1100,Field peas,Pulses,major,2016,1289.0,3,970.0,3.36,1.3288659793814432,ok
+IE,Ireland,P1200,Broad and field beans,Pulses,minor,2012,11674.0,3,3380.0,4.52,3.453846153846154,ok
+IE,Ireland,P1200,Broad and field beans,Pulses,minor,2016,25782.0,4,11520.0,5.34,2.238020833333333,ok
+IE,Ireland,R1000,Potatoes (including seed potatoes),Root crops,major,2012,93167.0,5,8990.0,25.8,10.363403781979978,ok
+IE,Ireland,S0000,Strawberries,Fruit,minor,2014,714.0,4,190.0,,3.7578947368421054,ok
+IE,Ireland,S0000,Strawberries,Fruit,minor,2018,1502.0,4,190.0,,7.905263157894737,ok
+IE,Ireland,U1000,Cultivated mushrooms,Mushrooms,minor,2011,2055.0,2,190.0,,10.81578947368421,ok
+IE,Ireland,V1100,Cauliflower and broccoli,Vegetables,minor,2011,2679.0,4,1010.0,,2.6524752475247526,ok
+IE,Ireland,V1100,Cauliflower and broccoli,Vegetables,minor,2015,3036.0,4,1000.0,,3.036,ok
+IE,Ireland,V1200,Brussels sprouts,Vegetables,minor,2011,676.0,3,180.0,,3.7555555555555555,ok
+IE,Ireland,V1200,Brussels sprouts,Vegetables,minor,2015,833.0,4,170.0,,4.9,ok
+IE,Ireland,V1300,Cabbages,Vegetables,minor,2011,2479.0,4,920.0,,2.6945652173913044,ok
+IE,Ireland,V1300,Cabbages,Vegetables,minor,2015,3548.0,4,720.0,,4.927777777777778,ok
+IE,Ireland,V2100,Leeks,Vegetables,minor,2011,166.0,3,60.0,,,area below 100 ha (rounding); intensity not computed
+IE,Ireland,V2100,Leeks,Vegetables,minor,2015,490.0,3,70.0,,,area below 100 ha (rounding); intensity not computed
+IE,Ireland,V2300,Lettuces,Vegetables,minor,2011,547.0,3,300.0,,1.8233333333333333,ok
+IE,Ireland,V2300,Lettuces,Vegetables,minor,2015,509.0,4,300.0,,1.6966666666666668,ok
+IE,Ireland,V2500,Spinach,Vegetables,minor,2015,653.0,3,100.0,,6.53,ok
+IE,Ireland,V3100,Tomatoes,Vegetables,minor,2015,10.0,2,10.0,,,area below 100 ha (rounding); intensity not computed
+IE,Ireland,V3420,Courgettes and marrows,Vegetables,minor,2011,119.0,3,10.0,,,area below 100 ha (rounding); intensity not computed
+IE,Ireland,V4100,Carrots,Vegetables,minor,2011,7699.0,5,650.0,,11.844615384615384,ok
+IE,Ireland,V4100,Carrots,Vegetables,minor,2015,2856.0,4,620.0,,4.606451612903226,ok
+IE,Ireland,V4210,Onions,Vegetables,minor,2011,3317.0,2,200.0,,16.585,ok
+IE,Ireland,V4210,Onions,Vegetables,minor,2015,4497.0,3,190.0,,23.66842105263158,ok
+IE,Ireland,V5100,Fresh peas,Vegetables,minor,2011,22.0,3,,,,no crop area reported
+IE,Ireland,V5200,Fresh beans,Vegetables,minor,2011,12.0,3,,,,no crop area reported
+IT,Italy,C1500,Grain maize and corn-cob-mix,Cereals,major,2017,929720.0,6,645740.0,9.88,1.4397745222535385,ok
+IT,Italy,C1500,Grain maize and corn-cob-mix,Cereals,major,2018,1099161.0,6,591210.0,10.13,1.8591718678642106,ok
+IT,Italy,C1500,Grain maize and corn-cob-mix,Cereals,major,2022,456394.0,4,563700.0,8.33,0.8096398793684584,ok
+IT,Italy,C1500,Grain maize and corn-cob-mix,Cereals,major,2023,502348.0,5,498450.0,10.73,1.007820242752533,ok
+IT,Italy,O1000,Olives,Permanent crops,major,2011,600208.0,5,1162470.0,,0.5163212814094127,ok
+IT,Italy,R1000,Potatoes (including seed potatoes),Root crops,major,2013,210230.0,6,50390.0,25.61,4.172057948005556,ok
+IT,Italy,R1000,Potatoes (including seed potatoes),Root crops,major,2018,125163.0,6,46430.0,,2.695735515830282,ok
+IT,Italy,R1000,Potatoes (including seed potatoes),Root crops,major,2019,115218.0,6,46810.0,,2.4613971373638113,ok
+IT,Italy,R1000,Potatoes (including seed potatoes),Root crops,major,2023,153062.0,6,45450.0,27.84,3.3677007700770076,ok
+IT,Italy,R1000,Potatoes (including seed potatoes),Root crops,major,2024,132239.0,5,49090.0,28.78,2.693807292727643,ok
+IT,Italy,V3100,Tomatoes,Vegetables,minor,2012,506480.0,6,91850.0,,5.514207947740882,ok
+IT,Italy,V3100,Tomatoes,Vegetables,minor,2014,979592.0,5,103110.0,,9.500455823877413,ok
+IT,Italy,V3100,Tomatoes,Vegetables,minor,2015,1172505.0,6,107180.0,,10.939587609628662,ok
+IT,Italy,V3100,Tomatoes,Vegetables,minor,2019,553225.0,6,99020.0,,5.587002625732175,ok
+IT,Italy,V3100,Tomatoes,Vegetables,minor,2020,594272.0,6,99780.0,,5.955822810182402,ok
+IT,Italy,V3100,Tomatoes,Vegetables,minor,2024,558914.0,5,102800.0,,5.436906614785992,ok
+IT,Italy,W1000,Grapes,Permanent crops,major,2010,19078455.0,5,777480.0,,24.53883701188455,ok
+IT,Italy,W1000,Grapes,Permanent crops,major,2015,24632557.0,4,672860.0,,36.60874030258895,ok
+IT,Italy,W1000,Grapes,Permanent crops,major,2016,16030671.0,6,673760.0,,23.792850569935883,ok
+IT,Italy,W1000,Grapes,Permanent crops,major,2020,16710614.0,6,703900.0,,23.74003977837761,ok
+IT,Italy,W1000,Grapes,Permanent crops,major,2021,17368292.0,6,702670.0,,24.71756585594945,ok
+LT,Lithuania,C1300,Barley,Cereals,major,2018,111300.0,4,225910.0,2.74,0.4926740737461821,ok
+LT,Lithuania,C1300,Barley,Cereals,major,2023,80270.0,4,159430.0,3.56,0.5034811516025842,ok
+LT,Lithuania,C1500,Grain maize and corn-cob-mix,Cereals,major,2014,16676.0,3,19000.0,6.06,0.8776842105263158,ok
+LT,Lithuania,F1110,Apples,Fruit,minor,2014,14331.0,3,11270.0,,1.271606033717835,ok
+LT,Lithuania,F1110,Apples,Fruit,minor,2018,10483.0,4,10130.0,,1.034846989141165,ok
+LT,Lithuania,F1110,Apples,Fruit,minor,2023,5867.0,4,9030.0,,0.6497231450719823,ok
+LT,Lithuania,F3200,Raspberries,Fruit,minor,2014,15.0,3,1420.0,,0.01056338028169014,ok
+LT,Lithuania,R1000,Potatoes (including seed potatoes),Root crops,major,2014,22570.0,3,26800.0,18.0,0.8421641791044776,ok
+LT,Lithuania,R1000,Potatoes (including seed potatoes),Root crops,major,2018,11252.0,3,18690.0,15.51,0.6020331728196897,ok
+LT,Lithuania,R1000,Potatoes (including seed potatoes),Root crops,major,2023,8301.0,3,14730.0,18.14,0.5635437881873727,ok
+LT,Lithuania,R2000,Sugar beet (excluding seed),Root crops,major,2014,46077.0,3,17000.0,53.0,2.7104117647058823,ok
+LT,Lithuania,R2000,Sugar beet (excluding seed),Root crops,major,2018,35532.0,3,15540.0,57.21,2.2864864864864867,ok
+LT,Lithuania,R2000,Sugar beet (excluding seed),Root crops,major,2023,18072.0,3,14420.0,72.19,1.253259361997226,ok
+LT,Lithuania,S0000,Strawberries,Fruit,minor,2014,509.0,3,1000.0,,0.509,ok
+LT,Lithuania,S0000,Strawberries,Fruit,minor,2018,137.0,3,830.0,,0.1650602409638554,ok
+LT,Lithuania,S0000,Strawberries,Fruit,minor,2023,288.0,4,790.0,,0.36455696202531646,ok
+LT,Lithuania,V1300,Cabbages,Vegetables,minor,2014,775.0,3,2090.0,,0.3708133971291866,ok
+LT,Lithuania,V4100,Carrots,Vegetables,minor,2014,1299.0,3,1760.0,,0.7380681818181818,ok
+LT,Lithuania,V4100,Carrots,Vegetables,minor,2018,650.0,3,1630.0,,0.3987730061349693,ok
+LT,Lithuania,V4100,Carrots,Vegetables,minor,2023,1463.0,3,1160.0,,1.2612068965517242,ok
+LT,Lithuania,V4210,Onions,Vegetables,minor,2014,970.0,3,1550.0,,0.6258064516129033,ok
+LT,Lithuania,V4210,Onions,Vegetables,minor,2018,2123.0,3,1570.0,,1.3522292993630574,ok
+LT,Lithuania,V4210,Onions,Vegetables,minor,2023,3030.0,3,1450.0,,2.089655172413793,ok
+LU,Luxembourg,R1000,Potatoes (including seed potatoes),Root crops,major,2012,35151.0,4,640.0,32.26,54.9234375,ok
+LU,Luxembourg,R1000,Potatoes (including seed potatoes),Root crops,major,2013,22905.0,3,590.0,29.59,38.82203389830509,ok
+LU,Luxembourg,R1000,Potatoes (including seed potatoes),Root crops,major,2018,30680.0,3,630.0,25.84,48.698412698412696,ok
+LU,Luxembourg,R1000,Potatoes (including seed potatoes),Root crops,major,2023,12159.0,6,560.0,22.82,21.7125,ok
+LV,Latvia,F1110,Apples,Fruit,minor,2014,3139.0,3,2700.0,,1.1625925925925926,ok
+LV,Latvia,F1110,Apples,Fruit,minor,2019,2234.0,3,3440.0,,0.6494186046511627,ok
+LV,Latvia,F1110,Apples,Fruit,minor,2024,3672.0,4,3100.0,,1.1845161290322581,ok
+LV,Latvia,F1120,Pears,Fruit,minor,2014,316.0,3,200.0,,1.58,ok
+LV,Latvia,F1120,Pears,Fruit,minor,2019,290.0,3,200.0,,1.45,ok
+LV,Latvia,F1120,Pears,Fruit,minor,2024,350.0,3,200.0,,1.75,ok
+LV,Latvia,F1240,Cherries,Fruit,minor,2014,121.0,3,,,,no crop area reported
+LV,Latvia,F1240,Cherries,Fruit,minor,2019,37.0,3,120.0,,0.30833333333333335,ok
+LV,Latvia,F1240,Cherries,Fruit,minor,2024,30.0,3,100.0,,0.3,ok
+LV,Latvia,F1250,Plums,Fruit,minor,2014,84.0,3,100.0,,0.84,ok
+LV,Latvia,F1250,Plums,Fruit,minor,2019,27.0,3,60.0,,,area below 100 ha (rounding); intensity not computed
+LV,Latvia,F1250,Plums,Fruit,minor,2024,45.0,3,100.0,,0.45,ok
+LV,Latvia,F3200,Raspberries,Fruit,minor,2014,78.0,3,100.0,,0.78,ok
+LV,Latvia,F3200,Raspberries,Fruit,minor,2019,31.0,4,200.0,,0.155,ok
+LV,Latvia,F3200,Raspberries,Fruit,minor,2024,24.0,2,300.0,,0.08,ok
+LV,Latvia,P1200,Broad and field beans,Pulses,minor,2017,69678.0,4,38200.0,,1.8240314136125655,ok
+LV,Latvia,P1200,Broad and field beans,Pulses,minor,2022,36178.0,4,25500.0,3.66,1.4187450980392158,ok
+LV,Latvia,R1000,Potatoes (including seed potatoes),Root crops,major,2014,20960.0,3,11100.0,18.0,1.8882882882882883,ok
+LV,Latvia,R1000,Potatoes (including seed potatoes),Root crops,major,2019,16481.0,3,10000.0,,1.6481,ok
+LV,Latvia,R1000,Potatoes (including seed potatoes),Root crops,major,2024,10173.0,3,7100.0,18.41,1.4328169014084506,ok
+LV,Latvia,S0000,Strawberries,Fruit,minor,2014,159.0,3,400.0,,0.3975,ok
+LV,Latvia,S0000,Strawberries,Fruit,minor,2019,132.0,4,490.0,,0.2693877551020408,ok
+LV,Latvia,S0000,Strawberries,Fruit,minor,2024,117.0,3,500.0,,0.234,ok
+LV,Latvia,V1300,Cabbages,Vegetables,minor,2014,600.0,3,800.0,,0.75,ok
+LV,Latvia,V1300,Cabbages,Vegetables,minor,2019,547.0,3,670.0,,0.8164179104477612,ok
+LV,Latvia,V1300,Cabbages,Vegetables,minor,2024,556.0,4,500.0,,1.112,ok
+LV,Latvia,V4100,Carrots,Vegetables,minor,2014,989.0,3,500.0,,1.978,ok
+LV,Latvia,V4100,Carrots,Vegetables,minor,2019,1634.0,3,510.0,,3.203921568627451,ok
+LV,Latvia,V4100,Carrots,Vegetables,minor,2024,1233.0,3,400.0,,3.0825,ok
+LV,Latvia,V4210,Onions,Vegetables,minor,2012,32.0,1,,,,no crop area reported
+LV,Latvia,V4210,Onions,Vegetables,minor,2014,1132.0,3,400.0,,2.83,ok
+LV,Latvia,V4210,Onions,Vegetables,minor,2019,1409.0,3,370.0,,3.808108108108108,ok
+LV,Latvia,V4210,Onions,Vegetables,minor,2024,1478.0,3,400.0,,3.695,ok
+MT,Malta,F1210,Peaches,Fruit,minor,2014,267.0,4,0.0,,,area below 100 ha (rounding); intensity not computed
+MT,Malta,F1210,Peaches,Fruit,minor,2019,28.0,2,0.0,,,area below 100 ha (rounding); intensity not computed
+MT,Malta,F1210,Peaches,Fruit,minor,2024,73.0,6,0.0,,,area below 100 ha (rounding); intensity not computed
+MT,Malta,R1000,Potatoes (including seed potatoes),Root crops,major,2014,4221.0,3,690.0,,6.1173913043478265,ok
+MT,Malta,S0000,Strawberries,Fruit,minor,2014,459.0,4,0.0,,,area below 100 ha (rounding); intensity not computed
+MT,Malta,S0000,Strawberries,Fruit,minor,2019,4531.0,2,0.0,,,area below 100 ha (rounding); intensity not computed
+MT,Malta,S0000,Strawberries,Fruit,minor,2024,7016.0,6,0.0,,,area below 100 ha (rounding); intensity not computed
+MT,Malta,V3100,Tomatoes,Vegetables,minor,2014,34810.0,3,0.0,,,area below 100 ha (rounding); intensity not computed
+MT,Malta,V3100,Tomatoes,Vegetables,minor,2019,22132.0,1,0.0,,,area below 100 ha (rounding); intensity not computed
+MT,Malta,V3100,Tomatoes,Vegetables,minor,2024,22135.0,6,0.0,,,area below 100 ha (rounding); intensity not computed
+MT,Malta,V3420,Courgettes and marrows,Vegetables,minor,2014,14827.0,3,0.0,,,area below 100 ha (rounding); intensity not computed
+MT,Malta,V3420,Courgettes and marrows,Vegetables,minor,2019,9043.0,2,0.0,,,area below 100 ha (rounding); intensity not computed
+MT,Malta,V3420,Courgettes and marrows,Vegetables,minor,2024,9358.0,6,0.0,,,area below 100 ha (rounding); intensity not computed
+MT,Malta,V4100,Carrots,Vegetables,minor,2014,388.0,3,0.0,,,area below 100 ha (rounding); intensity not computed
+MT,Malta,V4100,Carrots,Vegetables,minor,2019,382.0,1,0.0,,,area below 100 ha (rounding); intensity not computed
+MT,Malta,V4100,Carrots,Vegetables,minor,2024,61.0,6,0.0,,,area below 100 ha (rounding); intensity not computed
+MT,Malta,V4210,Onions,Vegetables,minor,2014,555.0,3,0.0,,,area below 100 ha (rounding); intensity not computed
+MT,Malta,V4210,Onions,Vegetables,minor,2019,267.0,2,0.0,,,area below 100 ha (rounding); intensity not computed
+MT,Malta,V4210,Onions,Vegetables,minor,2024,462.0,6,0.0,,,area below 100 ha (rounding); intensity not computed
+MT,Malta,W1000,Grapes,Permanent crops,major,2014,33707.0,4,,,,no crop area reported
+MT,Malta,W1000,Grapes,Permanent crops,major,2019,23556.0,3,420.0,,56.08571428571429,ok
+MT,Malta,W1000,Grapes,Permanent crops,major,2024,20806.0,6,420.0,,49.53809523809524,ok
+NL,Netherlands,C1500,Grain maize and corn-cob-mix,Cereals,major,2024,8658.0,4,14520.0,8.46,0.5962809917355372,ok
+NL,Netherlands,F1110,Apples,Fruit,minor,2012,255344.0,4,7950.0,,32.11874213836478,ok
+NL,Netherlands,F1110,Apples,Fruit,minor,2016,227118.0,5,7300.0,,31.11205479452055,ok
+NL,Netherlands,F1110,Apples,Fruit,minor,2020,129223.0,4,6200.0,,20.84241935483871,ok
+NL,Netherlands,F1110,Apples,Fruit,minor,2024,144202.0,4,5250.0,,27.46704761904762,ok
+NL,Netherlands,F1120,Pears,Fruit,minor,2012,206533.0,4,8170.0,,25.279436964504285,ok
+NL,Netherlands,F1120,Pears,Fruit,minor,2016,276136.0,4,9400.0,,29.376170212765956,ok
+NL,Netherlands,F1120,Pears,Fruit,minor,2020,195094.0,6,10000.0,,19.5094,ok
+NL,Netherlands,F1120,Pears,Fruit,minor,2024,303135.0,6,10040.0,,30.192729083665338,ok
+NL,Netherlands,I1110,Rape and turnip rape seeds,Oilseeds,major,2012,4506.0,4,2000.0,3.46,2.253,ok
+NL,Netherlands,I1110,Rape and turnip rape seeds,Oilseeds,major,2016,1750.0,5,1600.0,3.54,1.09375,ok
+NL,Netherlands,I1110,Rape and turnip rape seeds,Oilseeds,major,2020,2018.0,4,1670.0,3.53,1.208383233532934,ok
+NL,Netherlands,I1110,Rape and turnip rape seeds,Oilseeds,major,2024,1552.0,6,1460.0,3.15,1.063013698630137,ok
+NL,Netherlands,P9000,"Other dry pulses and protein crops n.e.c. (lentils, chickpeas, vetches, etc.)",Pulses,major,2012,3596.0,3,2000.0,,1.798,ok
+NL,Netherlands,P9000,"Other dry pulses and protein crops n.e.c. (lentils, chickpeas, vetches, etc.)",Pulses,major,2016,1537.0,3,0.0,,,area below 100 ha (rounding); intensity not computed
+NL,Netherlands,R1000,Potatoes (including seed potatoes),Root crops,major,2012,2152234.0,5,150000.0,45.2,14.348226666666667,ok
+NL,Netherlands,R1000,Potatoes (including seed potatoes),Root crops,major,2016,2264830.0,5,155590.0,42.88,14.556398226107076,ok
+NL,Netherlands,R1000,Potatoes (including seed potatoes),Root crops,major,2020,2147194.0,5,164500.0,42.67,13.052851063829788,ok
+NL,Netherlands,R1000,Potatoes (including seed potatoes),Root crops,major,2024,1833444.0,5,152670.0,41.7,12.009196305757516,ok
+NL,Netherlands,R2000,Sugar beet (excluding seed),Root crops,major,2012,357719.0,3,73000.0,78.9,4.900260273972603,ok
+NL,Netherlands,R2000,Sugar beet (excluding seed),Root crops,major,2016,272730.0,4,70720.0,77.79,3.8564762443438916,ok
+NL,Netherlands,R2000,Sugar beet (excluding seed),Root crops,major,2020,363263.0,5,81460.0,82.14,4.459403388165971,ok
+NL,Netherlands,R2000,Sugar beet (excluding seed),Root crops,major,2024,271718.0,4,84480.0,75.5,3.2163589015151515,ok
+NL,Netherlands,S0000,Strawberries,Fruit,minor,2012,25179.0,4,1800.0,,13.988333333333333,ok
+NL,Netherlands,S0000,Strawberries,Fruit,minor,2016,21550.0,6,1720.0,,12.529069767441861,ok
+NL,Netherlands,V1100,Cauliflower and broccoli,Vegetables,minor,2012,5248.0,4,4500.0,,1.1662222222222223,ok
+NL,Netherlands,V1100,Cauliflower and broccoli,Vegetables,minor,2016,9381.0,5,4290.0,,2.1867132867132866,ok
+NL,Netherlands,V1200,Brussels sprouts,Vegetables,minor,2012,17100.0,4,2710.0,,6.3099630996309966,ok
+NL,Netherlands,V1200,Brussels sprouts,Vegetables,minor,2016,14019.0,4,2510.0,,5.585258964143426,ok
+NL,Netherlands,V1200,Brussels sprouts,Vegetables,minor,2020,13205.0,6,2850.0,,4.633333333333334,ok
+NL,Netherlands,V1200,Brussels sprouts,Vegetables,minor,2024,7365.0,6,2800.0,,2.630357142857143,ok
+NL,Netherlands,V1300,Cabbages,Vegetables,minor,2012,9093.0,4,1640.0,,5.544512195121952,ok
+NL,Netherlands,V1300,Cabbages,Vegetables,minor,2016,10222.0,5,2770.0,,3.6902527075812275,ok
+NL,Netherlands,V1300,Cabbages,Vegetables,minor,2020,8644.0,6,2710.0,,3.1896678966789667,ok
+NL,Netherlands,V1300,Cabbages,Vegetables,minor,2024,11550.0,6,2690.0,,4.29368029739777,ok
+NL,Netherlands,V2100,Leeks,Vegetables,minor,2012,10783.0,3,2700.0,,3.9937037037037038,ok
+NL,Netherlands,V2100,Leeks,Vegetables,minor,2016,11213.0,3,2330.0,,4.812446351931331,ok
+NL,Netherlands,V2100,Leeks,Vegetables,minor,2020,12292.0,6,2530.0,,4.858498023715415,ok
+NL,Netherlands,V2100,Leeks,Vegetables,minor,2024,15349.0,6,3180.0,,4.826729559748427,ok
+NL,Netherlands,V2600,Asparagus,Vegetables,minor,2012,13707.0,3,2490.0,,5.504819277108433,ok
+NL,Netherlands,V2600,Asparagus,Vegetables,minor,2016,18804.0,4,2990.0,,6.288963210702341,ok
+NL,Netherlands,V2600,Asparagus,Vegetables,minor,2020,7562.0,5,2900.0,,2.607586206896552,ok
+NL,Netherlands,V2600,Asparagus,Vegetables,minor,2024,2460.0,5,2190.0,,1.1232876712328768,ok
+NL,Netherlands,V4100,Carrots,Vegetables,minor,2012,32020.0,3,9150.0,,3.4994535519125685,ok
+NL,Netherlands,V4100,Carrots,Vegetables,minor,2016,25881.0,4,9200.0,,2.8131521739130436,ok
+NL,Netherlands,V4100,Carrots,Vegetables,minor,2020,31877.0,5,9590.0,,3.323983315954119,ok
+NL,Netherlands,V4100,Carrots,Vegetables,minor,2024,30083.0,4,8640.0,,3.481828703703704,ok
+NL,Netherlands,V4210,Onions,Vegetables,minor,2012,486841.0,4,27240.0,,17.87228340675477,ok
+NL,Netherlands,V4210,Onions,Vegetables,minor,2016,531290.0,5,32720.0,,16.237469437652813,ok
+NL,Netherlands,V4210,Onions,Vegetables,minor,2020,470924.0,5,35940.0,,13.103060656649973,ok
+NL,Netherlands,V4210,Onions,Vegetables,minor,2024,242390.0,6,38710.0,,6.261689485920951,ok
+NL,Netherlands,V5100,Fresh peas,Vegetables,minor,2012,5301.0,3,3170.0,,1.6722397476340694,ok
+NL,Netherlands,V5100,Fresh peas,Vegetables,minor,2016,4837.0,4,3330.0,,1.4525525525525524,ok
+NL,Netherlands,V5200,Fresh beans,Vegetables,minor,2012,7333.0,3,4670.0,,1.570235546038544,ok
+NL,Netherlands,V5200,Fresh beans,Vegetables,minor,2016,8119.0,4,3080.0,,2.636038961038961,ok
+NL,Netherlands,V5200,Fresh beans,Vegetables,minor,2020,4832.0,4,3970.0,,1.2171284634760706,ok
+NL,Netherlands,V5200,Fresh beans,Vegetables,minor,2024,5472.0,6,5690.0,,0.9616871704745167,ok
+PL,Poland,C1500,Grain maize and corn-cob-mix,Cereals,major,2010,629800.0,5,334200.0,5.65,1.8845002992220228,ok
+PL,Poland,C1500,Grain maize and corn-cob-mix,Cereals,major,2016,512675.0,5,593500.0,7.15,0.8638163437236731,ok
+PL,Poland,C1500,Grain maize and corn-cob-mix,Cereals,major,2020,651963.0,6,946030.0,7.08,0.6891567920679048,ok
+PL,Poland,F1110,Apples,Fruit,minor,2012,1508604.0,5,194700.0,,7.748351309707242,ok
+PL,Poland,F1110,Apples,Fruit,minor,2018,1530285.0,4,166150.0,,9.210261811616009,ok
+PL,Poland,F1110,Apples,Fruit,minor,2020,1673841.0,6,152600.0,,10.96881389252949,ok
+PL,Poland,F1120,Pears,Fruit,minor,2010,33408.0,5,8400.0,,3.9771428571428573,ok
+PL,Poland,F1120,Pears,Fruit,minor,2016,26155.0,4,7490.0,,3.4919893190921227,ok
+PL,Poland,F1250,Plums,Fruit,minor,2014,29013.0,4,15300.0,,1.8962745098039215,ok
+PL,Poland,F1250,Plums,Fruit,minor,2019,20396.0,4,13630.0,,1.4964049889948643,ok
+PL,Poland,F3200,Raspberries,Fruit,minor,2013,55454.0,4,28800.0,,1.925486111111111,ok
+PL,Poland,F3200,Raspberries,Fruit,minor,2018,21767.0,5,29610.0,,0.7351232691658224,ok
+PL,Poland,R1000,Potatoes (including seed potatoes),Root crops,major,2012,524477.0,5,373000.0,24.4,1.4061045576407507,ok
+PL,Poland,R1000,Potatoes (including seed potatoes),Root crops,major,2017,499192.0,5,321260.0,27.88,1.5538566892859367,ok
+PL,Poland,R1000,Potatoes (including seed potatoes),Root crops,major,2020,636455.0,6,226070.0,34.77,2.8153005706197196,ok
+PL,Poland,R2000,Sugar beet (excluding seed),Root crops,major,2011,512798.0,6,203500.0,50.6,2.5198918918918918,ok
+PL,Poland,R2000,Sugar beet (excluding seed),Root crops,major,2016,500143.0,5,203400.0,65.79,2.458913470993117,ok
+PL,Poland,R2000,Sugar beet (excluding seed),Root crops,major,2020,753776.0,6,245720.0,60.83,3.0676216832166694,ok
+PL,Poland,S0000,Strawberries,Fruit,minor,2012,57877.0,5,50600.0,,1.1438142292490119,ok
+PL,Poland,S0000,Strawberries,Fruit,minor,2017,68790.0,4,49840.0,,1.3802166934189406,ok
+PL,Poland,S0000,Strawberries,Fruit,minor,2020,63510.0,6,33000.0,,1.9245454545454546,ok
+PL,Poland,V1300,Cabbages,Vegetables,minor,2012,15417.0,4,25700.0,,0.5998832684824903,ok
+PL,Poland,V1300,Cabbages,Vegetables,minor,2019,9223.0,5,21800.0,,0.42307339449541287,ok
+PL,Poland,V1300,Cabbages,Vegetables,minor,2020,11513.0,6,13700.0,,0.8403649635036496,ok
+PL,Poland,V3100,Tomatoes,Vegetables,minor,2011,40398.0,5,13500.0,,2.9924444444444442,ok
+PL,Poland,V3100,Tomatoes,Vegetables,minor,2017,22936.0,4,12640.0,,1.8145569620253164,ok
+PL,Poland,V3100,Tomatoes,Vegetables,minor,2020,25147.0,6,7800.0,,3.223974358974359,ok
+PL,Poland,V3200,Cucumbers,Vegetables,minor,2011,20738.0,5,10300.0,,2.0133980582524273,ok
+PL,Poland,V3200,Cucumbers,Vegetables,minor,2017,14282.0,4,9190.0,,1.5540805223068552,ok
+PL,Poland,V4100,Carrots,Vegetables,minor,2011,25237.0,4,23700.0,,1.0648523206751055,ok
+PL,Poland,V4100,Carrots,Vegetables,minor,2016,25402.0,5,22550.0,,1.1264745011086474,ok
+PL,Poland,V4100,Carrots,Vegetables,minor,2020,26283.0,6,17700.0,,1.484915254237288,ok
+PL,Poland,V4210,Onions,Vegetables,minor,2010,89490.0,5,28780.0,,3.1094510076441972,ok
+PL,Poland,V4210,Onions,Vegetables,minor,2016,98405.0,5,26980.0,,3.6473313565604153,ok
+PL,Poland,V4210,Onions,Vegetables,minor,2020,79790.0,6,23100.0,,3.454112554112554,ok
+PT,Portugal,C1300,Barley,Cereals,major,2013,4512.0,4,18380.0,1.85,0.2454842219804135,ok
+PT,Portugal,C1300,Barley,Cereals,major,2017,5615.0,4,23200.0,2.46,0.2420258620689655,ok
+PT,Portugal,C1300,Barley,Cereals,major,2022,12616.0,6,11930.0,2.33,1.0575020955574184,ok
+PT,Portugal,C1500,Grain maize and corn-cob-mix,Cereals,major,2013,141071.0,5,111790.0,8.31,1.2619286161552912,ok
+PT,Portugal,C1500,Grain maize and corn-cob-mix,Cereals,major,2017,128270.0,5,86520.0,8.61,1.4825473878871938,ok
+PT,Portugal,C1500,Grain maize and corn-cob-mix,Cereals,major,2022,159088.0,6,74640.0,9.62,2.1314040728831727,ok
+PT,Portugal,C2000,Rice,Cereals,minor,2013,53377.0,4,30180.0,5.97,1.768621603711067,ok
+PT,Portugal,C2000,Rice,Cereals,minor,2017,52481.0,4,28940.0,6.21,1.813441603317208,ok
+PT,Portugal,C2000,Rice,Cereals,minor,2022,80767.0,6,27260.0,5.71,2.962839325018342,ok
+PT,Portugal,F1110,Apples,Fruit,minor,2012,425123.0,5,12900.0,,32.95527131782946,ok
+PT,Portugal,F1110,Apples,Fruit,minor,2013,385524.0,5,13660.0,,28.222840409956078,ok
+PT,Portugal,F1110,Apples,Fruit,minor,2017,390863.0,5,13850.0,,28.22115523465704,ok
+PT,Portugal,F1110,Apples,Fruit,minor,2022,177719.0,6,13730.0,,12.943845593590677,ok
+PT,Portugal,F1120,Pears,Fruit,minor,2012,413412.0,5,11230.0,,36.81317898486198,ok
+PT,Portugal,F1120,Pears,Fruit,minor,2013,360926.0,5,12010.0,,30.052123230641133,ok
+PT,Portugal,F1120,Pears,Fruit,minor,2017,308212.0,5,11540.0,,26.708145580589253,ok
+PT,Portugal,F1120,Pears,Fruit,minor,2022,133844.0,6,10850.0,,12.335852534562212,ok
+PT,Portugal,O1000,Olives,Permanent crops,major,2012,858135.0,5,347290.0,,2.470946471248812,ok
+PT,Portugal,O1000,Olives,Permanent crops,major,2013,858133.0,5,351770.0,,2.439471813969355,ok
+PT,Portugal,O1000,Olives,Permanent crops,major,2017,843106.0,5,363970.0,,2.316416188147375,ok
+PT,Portugal,O1000,Olives,Permanent crops,major,2022,583330.0,6,379570.0,,1.5368179782385332,ok
+PT,Portugal,R1000,Potatoes (including seed potatoes),Root crops,major,2013,144116.0,6,26760.0,18.22,5.385500747384156,ok
+PT,Portugal,R1000,Potatoes (including seed potatoes),Root crops,major,2017,108733.0,6,23740.0,21.7,4.580160067396799,ok
+PT,Portugal,R1000,Potatoes (including seed potatoes),Root crops,major,2022,48951.0,6,14510.0,22.04,3.373604410751206,ok
+PT,Portugal,S0000,Strawberries,Fruit,minor,2012,17799.0,3,470.0,,37.87021276595745,ok
+PT,Portugal,S0000,Strawberries,Fruit,minor,2013,17799.0,3,440.0,,40.45227272727273,ok
+PT,Portugal,S0000,Strawberries,Fruit,minor,2017,10440.0,3,310.0,,33.67741935483871,ok
+PT,Portugal,S0000,Strawberries,Fruit,minor,2022,4260.0,6,520.0,,8.192307692307692,ok
+PT,Portugal,T1000,Oranges,Citrus,minor,2012,131060.0,6,16540.0,,7.923821039903265,ok
+PT,Portugal,T1000,Oranges,Citrus,minor,2013,131055.0,6,16560.0,,7.913949275362318,ok
+PT,Portugal,T1000,Oranges,Citrus,minor,2017,120757.0,6,16980.0,,7.111719670200236,ok
+PT,Portugal,T1000,Oranges,Citrus,minor,2022,93169.0,6,17210.0,,5.413654851830331,ok
+PT,Portugal,V1100,Cauliflower and broccoli,Vegetables,minor,2012,13132.0,4,3730.0,,3.520643431635389,ok
+PT,Portugal,V1100,Cauliflower and broccoli,Vegetables,minor,2013,13132.0,4,3460.0,,3.7953757225433526,ok
+PT,Portugal,V1100,Cauliflower and broccoli,Vegetables,minor,2017,14656.0,4,3570.0,,4.10532212885154,ok
+PT,Portugal,V1100,Cauliflower and broccoli,Vegetables,minor,2022,32527.0,6,4110.0,,7.914111922141119,ok
+PT,Portugal,V1300,Cabbages,Vegetables,minor,2012,21145.0,4,3030.0,,6.978547854785479,ok
+PT,Portugal,V1300,Cabbages,Vegetables,minor,2013,21145.0,4,3240.0,,6.526234567901234,ok
+PT,Portugal,V1300,Cabbages,Vegetables,minor,2017,24023.0,4,2690.0,,8.930483271375465,ok
+PT,Portugal,V1300,Cabbages,Vegetables,minor,2022,14461.0,6,4230.0,,3.418676122931442,ok
+PT,Portugal,V2100,Leeks,Vegetables,minor,2012,8547.0,5,840.0,,10.175,ok
+PT,Portugal,V2100,Leeks,Vegetables,minor,2013,8547.0,5,1030.0,,8.298058252427184,ok
+PT,Portugal,V2100,Leeks,Vegetables,minor,2017,10942.0,5,820.0,,13.34390243902439,ok
+PT,Portugal,V2100,Leeks,Vegetables,minor,2022,2007.0,6,740.0,,2.712162162162162,ok
+PT,Portugal,V2300,Lettuces,Vegetables,minor,2012,9196.0,4,2510.0,,3.6637450199203188,ok
+PT,Portugal,V2300,Lettuces,Vegetables,minor,2013,9196.0,4,2750.0,,3.344,ok
+PT,Portugal,V2300,Lettuces,Vegetables,minor,2017,9606.0,4,2280.0,,4.213157894736842,ok
+PT,Portugal,V2300,Lettuces,Vegetables,minor,2022,11504.0,6,2310.0,,4.98008658008658,ok
+PT,Portugal,V2500,Spinach,Vegetables,minor,2012,3445.0,3,740.0,,4.655405405405405,ok
+PT,Portugal,V2500,Spinach,Vegetables,minor,2013,3445.0,3,640.0,,5.3828125,ok
+PT,Portugal,V2500,Spinach,Vegetables,minor,2017,3423.0,3,540.0,,6.338888888888889,ok
+PT,Portugal,V2500,Spinach,Vegetables,minor,2022,2324.0,6,500.0,,4.648,ok
+PT,Portugal,V3200,Cucumbers,Vegetables,minor,2012,7872.0,4,150.0,,52.48,ok
+PT,Portugal,V3200,Cucumbers,Vegetables,minor,2013,7872.0,4,160.0,,49.2,ok
+PT,Portugal,V3200,Cucumbers,Vegetables,minor,2017,6742.0,4,110.0,,61.29090909090909,ok
+PT,Portugal,V3200,Cucumbers,Vegetables,minor,2022,511.0,6,190.0,,2.6894736842105265,ok
+PT,Portugal,V3410,Eggplants,Vegetables,minor,2012,1374.0,3,90.0,,,area below 100 ha (rounding); intensity not computed
+PT,Portugal,V3410,Eggplants,Vegetables,minor,2013,1374.0,3,90.0,,,area below 100 ha (rounding); intensity not computed
+PT,Portugal,V3410,Eggplants,Vegetables,minor,2017,704.0,3,140.0,,5.0285714285714285,ok
+PT,Portugal,V3410,Eggplants,Vegetables,minor,2022,467.0,6,90.0,,,area below 100 ha (rounding); intensity not computed
+PT,Portugal,V3420,Courgettes and marrows,Vegetables,minor,2012,17754.0,4,380.0,,46.72105263157895,ok
+PT,Portugal,V3420,Courgettes and marrows,Vegetables,minor,2013,17754.0,4,500.0,,35.508,ok
+PT,Portugal,V3420,Courgettes and marrows,Vegetables,minor,2017,8444.0,4,460.0,,18.356521739130436,ok
+PT,Portugal,V3420,Courgettes and marrows,Vegetables,minor,2022,1325.0,6,560.0,,2.3660714285714284,ok
+PT,Portugal,V3600,Peppers (capsicum),Vegetables,minor,2012,42881.0,4,1360.0,,31.53014705882353,ok
+PT,Portugal,V3600,Peppers (capsicum),Vegetables,minor,2013,42881.0,4,960.0,,44.66770833333333,ok
+PT,Portugal,V3600,Peppers (capsicum),Vegetables,minor,2017,39904.0,4,1210.0,,32.978512396694214,ok
+PT,Portugal,V3600,Peppers (capsicum),Vegetables,minor,2022,4336.0,6,1060.0,,4.090566037735849,ok
+PT,Portugal,V4100,Carrots,Vegetables,minor,2012,10235.0,4,1800.0,,5.686111111111111,ok
+PT,Portugal,V4100,Carrots,Vegetables,minor,2013,10235.0,4,1850.0,,5.532432432432432,ok
+PT,Portugal,V4100,Carrots,Vegetables,minor,2017,12165.0,4,2060.0,,5.905339805825243,ok
+PT,Portugal,V4100,Carrots,Vegetables,minor,2022,7175.0,6,2060.0,,3.483009708737864,ok
+PT,Portugal,V4210,Onions,Vegetables,minor,2012,14152.0,3,1770.0,,7.9954802259887,ok
+PT,Portugal,V4210,Onions,Vegetables,minor,2013,14152.0,3,1460.0,,9.693150684931506,ok
+PT,Portugal,V4210,Onions,Vegetables,minor,2017,11587.0,3,1690.0,,6.85621301775148,ok
+PT,Portugal,V4210,Onions,Vegetables,minor,2022,4331.0,6,1570.0,,2.75859872611465,ok
+PT,Portugal,V4500,Radishes,Vegetables,minor,2012,141.0,2,130.0,,1.0846153846153845,ok
+PT,Portugal,V4500,Radishes,Vegetables,minor,2013,141.0,2,50.0,,,area below 100 ha (rounding); intensity not computed
+PT,Portugal,V4500,Radishes,Vegetables,minor,2017,222.0,2,410.0,,0.5414634146341464,ok
+PT,Portugal,V4500,Radishes,Vegetables,minor,2022,312.0,6,90.0,,,area below 100 ha (rounding); intensity not computed
+PT,Portugal,V4600,Garlic,Vegetables,minor,2012,4772.0,3,360.0,,13.255555555555556,ok
+PT,Portugal,V4600,Garlic,Vegetables,minor,2013,4772.0,3,160.0,,29.825,ok
+PT,Portugal,V4600,Garlic,Vegetables,minor,2017,2697.0,3,240.0,,11.2375,ok
+PT,Portugal,V4600,Garlic,Vegetables,minor,2022,2092.0,6,570.0,,3.670175438596491,ok
+PT,Portugal,V5100,Fresh peas,Vegetables,minor,2012,3261.0,3,940.0,,3.4691489361702126,ok
+PT,Portugal,V5100,Fresh peas,Vegetables,minor,2013,3261.0,3,620.0,,5.259677419354839,ok
+PT,Portugal,V5100,Fresh peas,Vegetables,minor,2017,3143.0,3,1560.0,,2.0147435897435897,ok
+PT,Portugal,V5100,Fresh peas,Vegetables,minor,2022,4482.0,6,1940.0,,2.3103092783505152,ok
+PT,Portugal,V5200,Fresh beans,Vegetables,minor,2012,6546.0,4,630.0,,10.39047619047619,ok
+PT,Portugal,V5200,Fresh beans,Vegetables,minor,2013,6546.0,4,560.0,,11.689285714285715,ok
+PT,Portugal,V5200,Fresh beans,Vegetables,minor,2017,4745.0,4,690.0,,6.8768115942028984,ok
+PT,Portugal,V5200,Fresh beans,Vegetables,minor,2022,1068.0,6,1030.0,,1.036893203883495,ok
+PT,Portugal,W1000,Grapes,Permanent crops,major,2013,4975491.0,6,179500.0,,27.718612813370473,ok
+PT,Portugal,W1000,Grapes,Permanent crops,major,2017,2737231.0,6,178950.0,,15.296065940206761,ok
+PT,Portugal,W1000,Grapes,Permanent crops,major,2022,1081970.0,6,175790.0,,6.1549007338301385,ok
+RO,Romania,C1100,Wheat and spelt,Cereals,major,2013,1984970.0,5,2103990.0,3.47,0.9434312900726715,ok
+RO,Romania,C1100,Wheat and spelt,Cereals,major,2018,1553551.0,6,2116150.0,4.79,0.7341403019634714,ok
+RO,Romania,C1100,Wheat and spelt,Cereals,major,2023,1360481.0,6,2317690.0,4.15,0.5869986926638161,ok
+RO,Romania,C1300,Barley,Cereals,major,2013,256948.0,5,495690.0,3.11,0.5183643002683128,ok
+RO,Romania,C1300,Barley,Cereals,major,2018,228740.0,5,423500.0,4.42,0.5401180637544274,ok
+RO,Romania,C1300,Barley,Cereals,major,2023,312889.0,6,497770.0,4.01,0.6285814733712357,ok
+RO,Romania,C1500,Grain maize and corn-cob-mix,Cereals,major,2013,2243804.0,3,2518880.0,4.49,0.8907943212856507,ok
+RO,Romania,C1500,Grain maize and corn-cob-mix,Cereals,major,2018,2163711.0,6,2443950.0,7.64,0.8853335788375376,ok
+RO,Romania,C1500,Grain maize and corn-cob-mix,Cereals,major,2023,1694745.0,6,2196110.0,3.98,0.7717031478386784,ok
+RO,Romania,C2000,Rice,Cereals,minor,2013,26955.0,3,11930.0,4.53,2.2594300083822296,ok
+RO,Romania,C2000,Rice,Cereals,minor,2018,610.0,3,8250.0,5.19,0.07393939393939394,ok
+RO,Romania,F1110,Apples,Fruit,minor,2013,190748.0,3,60280.0,,3.1643662906436627,ok
+RO,Romania,F1110,Apples,Fruit,minor,2018,158518.0,5,53940.0,,2.9387838338895067,ok
+RO,Romania,F1110,Apples,Fruit,minor,2023,193792.0,6,54290.0,,3.569570823356051,ok
+RO,Romania,F1120,Pears,Fruit,minor,2013,4042.0,3,3910.0,,1.033759590792839,ok
+RO,Romania,F1120,Pears,Fruit,minor,2018,4256.0,4,3100.0,,1.3729032258064515,ok
+RO,Romania,F1210,Peaches,Fruit,minor,2013,3270.0,4,1930.0,,1.694300518134715,ok
+RO,Romania,F1210,Peaches,Fruit,minor,2018,1923.0,4,1640.0,,1.1725609756097561,ok
+RO,Romania,F1230,Apricots,Fruit,minor,2013,2642.0,4,2840.0,,0.930281690140845,ok
+RO,Romania,F1230,Apricots,Fruit,minor,2018,771.0,3,1970.0,,0.3913705583756345,ok
+RO,Romania,F1240,Cherries,Fruit,minor,2013,9102.0,4,7080.0,,1.285593220338983,ok
+RO,Romania,F1250,Plums,Fruit,minor,2013,102253.0,4,68010.0,,1.5034994853697985,ok
+RO,Romania,F1250,Plums,Fruit,minor,2018,154436.0,3,65910.0,,2.343134577454104,ok
+RO,Romania,F4100,Walnuts,Nuts,minor,2013,155.0,4,1480.0,,0.10472972972972973,ok
+RO,Romania,F4100,Walnuts,Nuts,minor,2018,148.0,3,1590.0,,0.0930817610062893,ok
+RO,Romania,I1110,Rape and turnip rape seeds,Oilseeds,major,2013,155159.0,4,276600.0,2.41,0.5609508315256688,ok
+RO,Romania,I1110,Rape and turnip rape seeds,Oilseeds,major,2018,299938.0,6,632680.0,2.55,0.4740753619523298,ok
+RO,Romania,I1110,Rape and turnip rape seeds,Oilseeds,major,2023,363078.0,6,641430.0,2.79,0.5660446190543006,ok
+RO,Romania,I1120,Sunflower seed,Oilseeds,major,2013,993032.0,4,1074580.0,1.99,0.9241117459844777,ok
+RO,Romania,I1120,Sunflower seed,Oilseeds,major,2018,891494.0,5,1006990.0,3.04,0.885305713065671,ok
+RO,Romania,I1120,Sunflower seed,Oilseeds,major,2023,649031.0,6,1077870.0,1.87,0.6021421878334122,ok
+RO,Romania,I3000,Tobacco,Industrial crops,minor,2013,859.0,3,940.0,1.44,0.9138297872340425,ok
+RO,Romania,I3000,Tobacco,Industrial crops,minor,2018,348.0,3,920.0,1.37,0.3782608695652174,ok
+RO,Romania,P1100,Field peas,Pulses,major,2013,4702.0,2,31620.0,1.72,0.1487033523086654,ok
+RO,Romania,P1100,Field peas,Pulses,major,2018,46301.0,5,118100.0,1.45,0.39204911092294664,ok
+RO,Romania,P1200,Broad and field beans,Pulses,minor,2013,4846.0,2,21220.0,0.89,0.22836946277097078,ok
+RO,Romania,P1200,Broad and field beans,Pulses,minor,2018,9753.0,4,12280.0,1.41,0.7942182410423453,ok
+RO,Romania,R1000,Potatoes (including seed potatoes),Root crops,major,2013,267140.0,5,207610.0,15.85,1.286739559751457,ok
+RO,Romania,R1000,Potatoes (including seed potatoes),Root crops,major,2018,458918.0,6,173300.0,17.44,2.648113098672822,ok
+RO,Romania,R1000,Potatoes (including seed potatoes),Root crops,major,2023,85410.0,6,79490.0,14.89,1.074474776701472,ok
+RO,Romania,R2000,Sugar beet (excluding seed),Root crops,major,2013,50107.0,4,28140.0,36.57,1.7806325515280739,ok
+RO,Romania,R2000,Sugar beet (excluding seed),Root crops,major,2018,36818.0,5,25720.0,38.03,1.4314930015552099,ok
+RO,Romania,S0000,Strawberries,Fruit,minor,2013,1551.0,3,2360.0,,0.6572033898305085,ok
+RO,Romania,S0000,Strawberries,Fruit,minor,2018,4405.0,4,3270.0,,1.3470948012232415,ok
+RO,Romania,V1100,Cauliflower and broccoli,Vegetables,minor,2013,227.0,4,3310.0,,0.06858006042296072,ok
+RO,Romania,V1100,Cauliflower and broccoli,Vegetables,minor,2018,1509.0,4,3350.0,,0.45044776119402985,ok
+RO,Romania,V1300,Cabbages,Vegetables,minor,2013,7817.0,5,34290.0,,0.22796733741615632,ok
+RO,Romania,V1300,Cabbages,Vegetables,minor,2018,27725.0,4,28680.0,,0.9667015341701534,ok
+RO,Romania,V2300,Lettuces,Vegetables,minor,2013,63.0,4,140.0,,0.45,ok
+RO,Romania,V2300,Lettuces,Vegetables,minor,2018,74.0,4,150.0,,0.49333333333333335,ok
+RO,Romania,V2500,Spinach,Vegetables,minor,2013,46.0,3,150.0,,0.30666666666666664,ok
+RO,Romania,V2500,Spinach,Vegetables,minor,2018,243.0,5,120.0,,2.025,ok
+RO,Romania,V3100,Tomatoes,Vegetables,minor,2013,65450.0,6,28070.0,,2.3316708229426433,ok
+RO,Romania,V3100,Tomatoes,Vegetables,minor,2018,118212.0,6,22970.0,,5.146364823683065,ok
+RO,Romania,V3100,Tomatoes,Vegetables,minor,2023,35608.0,6,17540.0,,2.0301026225769667,ok
+RO,Romania,V3200,Cucumbers,Vegetables,minor,2013,13718.0,6,6320.0,,2.1705696202531644,ok
+RO,Romania,V3200,Cucumbers,Vegetables,minor,2018,17047.0,6,6040.0,,2.8223509933774835,ok
+RO,Romania,V3410,Eggplants,Vegetables,minor,2013,4454.0,5,4730.0,,0.9416490486257928,ok
+RO,Romania,V3410,Eggplants,Vegetables,minor,2018,4001.0,4,4800.0,,0.8335416666666666,ok
+RO,Romania,V3600,Peppers (capsicum),Vegetables,minor,2013,8110.0,5,10920.0,,0.7426739926739927,ok
+RO,Romania,V3600,Peppers (capsicum),Vegetables,minor,2018,6211.0,4,9960.0,,0.6235943775100402,ok
+RO,Romania,V4100,Carrots,Vegetables,minor,2013,2405.0,4,8580.0,,0.2803030303030303,ok
+RO,Romania,V4100,Carrots,Vegetables,minor,2018,4807.0,5,8310.0,,0.578459687123947,ok
+RO,Romania,V4210,Onions,Vegetables,minor,2013,11156.0,6,19320.0,,0.5774327122153209,ok
+RO,Romania,V4210,Onions,Vegetables,minor,2018,21510.0,6,17290.0,,1.2440717177559282,ok
+RO,Romania,V4600,Garlic,Vegetables,minor,2013,253.0,4,5980.0,,0.04230769230769231,ok
+RO,Romania,V4600,Garlic,Vegetables,minor,2018,1540.0,5,5880.0,,0.2619047619047619,ok
+RO,Romania,V5100,Fresh peas,Vegetables,minor,2013,484.0,4,2600.0,,0.18615384615384614,ok
+RO,Romania,V5100,Fresh peas,Vegetables,minor,2018,4119.0,4,2190.0,,1.8808219178082193,ok
+RO,Romania,V5200,Fresh beans,Vegetables,minor,2013,533.0,4,5500.0,,0.0969090909090909,ok
+RO,Romania,V5200,Fresh beans,Vegetables,minor,2018,1434.0,4,4970.0,,0.2885311871227364,ok
+RO,Romania,W1000,Grapes,Permanent crops,major,2013,1201644.0,4,176880.0,,6.793554952510177,ok
+RO,Romania,W1000,Grapes,Permanent crops,major,2018,1027650.0,5,172800.0,,5.947048611111111,ok
+RO,Romania,W1000,Grapes,Permanent crops,major,2023,1199453.0,6,164170.0,,7.306164341840775,ok
+SE,Sweden,C1100,Wheat and spelt,Cereals,major,2017,257137.0,3,471870.0,6.99,0.544931866827728,ok
+SE,Sweden,C1100,Wheat and spelt,Cereals,major,2021,324551.0,4,479130.0,6.32,0.6773756600505082,ok
+SE,Sweden,C1300,Barley,Cereals,major,2017,126167.0,3,309280.0,5.29,0.407937790998448,ok
+SE,Sweden,C1300,Barley,Cereals,major,2021,119411.0,4,270500.0,3.92,0.441445471349353,ok
+SE,Sweden,F1110,Apples,Fruit,minor,2010,7539.0,3,1420.0,,5.309154929577465,ok
+SE,Sweden,F1110,Apples,Fruit,minor,2017,5769.0,3,1400.0,,4.1207142857142856,ok
+SE,Sweden,F1110,Apples,Fruit,minor,2021,9206.0,3,1460.0,,6.3054794520547945,ok
+SE,Sweden,I1110,Rape and turnip rape seeds,Oilseeds,major,2017,80419.0,3,114240.0,3.3,0.7039478291316527,ok
+SE,Sweden,I1110,Rape and turnip rape seeds,Oilseeds,major,2021,32883.0,5,105950.0,3.24,0.310363378952336,ok
+SE,Sweden,I5000,"Aromatic, medicinal and culinary plants",Industrial crops,minor,2021,10.0,2,0.0,,,area below 100 ha (rounding); intensity not computed
+SE,Sweden,P1100,Field peas,Pulses,major,2017,18049.0,1,23860.0,3.41,0.7564543168482817,ok
+SE,Sweden,P1100,Field peas,Pulses,major,2021,7201.0,3,22040.0,2.51,0.3267241379310345,ok
+SE,Sweden,P1200,Broad and field beans,Pulses,minor,2017,8944.0,3,30490.0,3.55,0.29334207937028534,ok
+SE,Sweden,P1200,Broad and field beans,Pulses,minor,2021,2572.0,3,20240.0,2.38,0.12707509881422924,ok
+SE,Sweden,P9000,"Other dry pulses and protein crops n.e.c. (lentils, chickpeas, vetches, etc.)",Pulses,major,2017,2260.0,1,750.0,1.43,3.013333333333333,ok
+SE,Sweden,P9000,"Other dry pulses and protein crops n.e.c. (lentils, chickpeas, vetches, etc.)",Pulses,major,2021,625.0,1,770.0,,0.8116883116883117,ok
+SE,Sweden,R1000,Potatoes (including seed potatoes),Root crops,major,2010,80799.0,3,27200.0,30.01,2.9705514705882354,ok
+SE,Sweden,R1000,Potatoes (including seed potatoes),Root crops,major,2017,70196.0,3,24570.0,34.7,2.856980056980057,ok
+SE,Sweden,R1000,Potatoes (including seed potatoes),Root crops,major,2021,53005.0,3,23750.0,34.78,2.2317894736842105,ok
+SE,Sweden,R2000,Sugar beet (excluding seed),Root crops,major,2017,3416.0,1,30990.0,63.2,0.11022910616327848,ok
+SE,Sweden,R2000,Sugar beet (excluding seed),Root crops,major,2021,67117.0,3,28600.0,71.56,2.346748251748252,ok
+SE,Sweden,S0000,Strawberries,Fruit,minor,2010,9788.0,3,1870.0,,5.234224598930481,ok
+SE,Sweden,S0000,Strawberries,Fruit,minor,2017,7272.0,3,1970.0,,3.6913705583756347,ok
+SE,Sweden,S0000,Strawberries,Fruit,minor,2021,5273.0,3,2080.0,,2.535096153846154,ok
+SE,Sweden,V4100,Carrots,Vegetables,minor,2017,3161.0,1,1700.0,,1.8594117647058823,ok
+SE,Sweden,V4100,Carrots,Vegetables,minor,2021,2728.0,3,1810.0,,1.507182320441989,ok
+SE,Sweden,V4210,Onions,Vegetables,minor,2017,7042.0,2,1260.0,,5.588888888888889,ok
+SE,Sweden,V4210,Onions,Vegetables,minor,2021,9122.0,3,1500.0,,6.081333333333333,ok
+SE,Sweden,V5100,Fresh peas,Vegetables,minor,2017,2176.0,1,2500.0,,0.8704,ok
+SE,Sweden,V5100,Fresh peas,Vegetables,minor,2021,2974.0,2,5890.0,,0.5049235993208828,ok
+SI,Slovenia,C1100,Wheat and spelt,Cereals,major,2014,25565.0,2,33120.0,,0.7718900966183575,ok
+SI,Slovenia,C1100,Wheat and spelt,Cereals,major,2017,16543.0,4,28020.0,5.03,0.5903997144896502,ok
+SI,Slovenia,C1500,Grain maize and corn-cob-mix,Cereals,major,2014,93214.0,3,38330.0,9.04,2.431881033133316,ok
+SI,Slovenia,C1500,Grain maize and corn-cob-mix,Cereals,major,2017,27582.0,1,38290.0,7.11,0.720344737529381,ok
+SI,Slovenia,F1110,Apples,Fruit,minor,2014,67075.0,3,2550.0,,26.30392156862745,ok
+SI,Slovenia,F1110,Apples,Fruit,minor,2017,51120.0,1,2360.0,,21.661016949152543,ok
+SI,Slovenia,I1110,Rape and turnip rape seeds,Oilseeds,major,2017,1988.0,2,3440.0,2.62,0.577906976744186,ok
+SI,Slovenia,I4000,Hops,Industrial crops,minor,2017,17678.0,3,1590.0,1.36,11.118238993710692,ok
+SI,Slovenia,W1000,Grapes,Permanent crops,major,2017,7885.0,2,15860.0,,0.49716267339218156,ok
+SK,Slovakia,C1500,Grain maize and corn-cob-mix,Cereals,major,2014,195152.0,5,216190.0,7.33,0.902687450853416,ok
+SK,Slovakia,C1500,Grain maize and corn-cob-mix,Cereals,major,2018,191606.0,4,179030.0,8.41,1.0702452102999498,ok
+SK,Slovakia,C1500,Grain maize and corn-cob-mix,Cereals,major,2021,205621.0,4,203160.0,7.77,1.0121136050403623,ok
+SK,Slovakia,F1110,Apples,Fruit,minor,2014,28245.0,5,2560.0,,11.033203125,ok
+SK,Slovakia,F1110,Apples,Fruit,minor,2018,1633.0,2,2140.0,,0.7630841121495328,ok
+SK,Slovakia,F1110,Apples,Fruit,minor,2021,22792.0,3,1640.0,,13.897560975609757,ok
+SK,Slovakia,F1120,Pears,Fruit,minor,2014,210.0,3,130.0,,1.6153846153846154,ok
+SK,Slovakia,F1120,Pears,Fruit,minor,2018,33.0,2,120.0,,0.275,ok
+SK,Slovakia,F1210,Peaches,Fruit,minor,2014,2733.0,4,430.0,,6.355813953488372,ok
+SK,Slovakia,F1210,Peaches,Fruit,minor,2018,1320.0,4,360.0,,3.6666666666666665,ok
+SK,Slovakia,F1210,Peaches,Fruit,minor,2021,1418.0,2,280.0,,5.064285714285714,ok
+SK,Slovakia,F1230,Apricots,Fruit,minor,2014,213.0,4,180.0,,1.1833333333333333,ok
+SK,Slovakia,F1230,Apricots,Fruit,minor,2018,232.0,3,160.0,,1.45,ok
+SK,Slovakia,F1250,Plums,Fruit,minor,2014,380.0,3,520.0,,0.7307692307692307,ok
+SK,Slovakia,F1250,Plums,Fruit,minor,2018,231.0,2,610.0,,0.37868852459016394,ok
+SK,Slovakia,F1250,Plums,Fruit,minor,2021,388.0,3,580.0,,0.6689655172413793,ok
+SK,Slovakia,I1120,Sunflower seed,Oilseeds,major,2014,127691.0,5,76590.0,2.66,1.6672019845932888,ok
+SK,Slovakia,I1120,Sunflower seed,Oilseeds,major,2018,105493.0,4,68800.0,2.96,1.533328488372093,ok
+SK,Slovakia,I1120,Sunflower seed,Oilseeds,major,2021,87268.0,3,73360.0,2.69,1.1895856052344602,ok
+SK,Slovakia,I4000,Hops,Industrial crops,minor,2018,1507.0,3,140.0,0.77,10.764285714285714,ok
+SK,Slovakia,P1100,Field peas,Pulses,major,2014,6596.0,3,4500.0,2.61,1.4657777777777778,ok
+SK,Slovakia,P1100,Field peas,Pulses,major,2018,8155.0,2,8039.999999999999,2.02,1.0143034825870647,ok
+SK,Slovakia,P1100,Field peas,Pulses,major,2021,9896.0,3,10710.0,2.36,0.9239962651727358,ok
+SK,Slovakia,P9000,"Other dry pulses and protein crops n.e.c. (lentils, chickpeas, vetches, etc.)",Pulses,major,2018,416.0,2,1750.0,1.33,0.2377142857142857,ok
+SK,Slovakia,R1000,Potatoes (including seed potatoes),Root crops,major,2014,25685.0,4,9110.0,20.46,2.819429198682766,ok
+SK,Slovakia,R1000,Potatoes (including seed potatoes),Root crops,major,2018,7555.0,1,7760.0,21.9,0.9735824742268041,ok
+SK,Slovakia,R1000,Potatoes (including seed potatoes),Root crops,major,2021,28227.0,3,6070.0,24.88,4.650247116968698,ok
+SK,Slovakia,R2000,Sugar beet (excluding seed),Root crops,major,2014,100309.0,5,22210.0,61.04,4.516389013957677,ok
+SK,Slovakia,R2000,Sugar beet (excluding seed),Root crops,major,2018,99000.0,5,21910.0,59.88,4.518484710178001,ok
+SK,Slovakia,R2000,Sugar beet (excluding seed),Root crops,major,2021,61285.0,3,21800.0,62.57,2.811238532110092,ok
+SK,Slovakia,S0000,Strawberries,Fruit,minor,2014,706.0,3,200.0,,3.53,ok
+SK,Slovakia,S0000,Strawberries,Fruit,minor,2018,329.0,3,170.0,,1.9352941176470588,ok
+SK,Slovakia,S0000,Strawberries,Fruit,minor,2021,1131.0,3,610.0,,1.8540983606557377,ok
+SK,Slovakia,V1300,Cabbages,Vegetables,minor,2014,519.0,4,450.0,,1.1533333333333333,ok
+SK,Slovakia,V1300,Cabbages,Vegetables,minor,2018,469.0,3,380.0,,1.2342105263157894,ok
+SK,Slovakia,V1300,Cabbages,Vegetables,minor,2021,275.0,3,440.0,,0.625,ok
+SK,Slovakia,V2600,Asparagus,Vegetables,minor,2018,2.0,1,220.0,,0.00909090909090909,ok
+SK,Slovakia,V3100,Tomatoes,Vegetables,minor,2014,2789.0,4,510.0,,5.468627450980392,ok
+SK,Slovakia,V3100,Tomatoes,Vegetables,minor,2018,3412.0,3,590.0,,5.783050847457627,ok
+SK,Slovakia,V3100,Tomatoes,Vegetables,minor,2021,1587.0,2,240.0,,6.6125,ok
+SK,Slovakia,V3420,Courgettes and marrows,Vegetables,minor,2018,1708.0,1,0.0,,,area below 100 ha (rounding); intensity not computed
+SK,Slovakia,V3600,Peppers (capsicum),Vegetables,minor,2014,432.0,4,290.0,,1.4896551724137932,ok
+SK,Slovakia,V3600,Peppers (capsicum),Vegetables,minor,2018,472.0,4,270.0,,1.7481481481481482,ok
+SK,Slovakia,V3600,Peppers (capsicum),Vegetables,minor,2021,234.0,3,180.0,,1.3,ok
+SK,Slovakia,V4100,Carrots,Vegetables,minor,2014,578.0,3,230.0,,2.5130434782608697,ok
+SK,Slovakia,V4100,Carrots,Vegetables,minor,2018,694.0,3,280.0,,2.4785714285714286,ok
+SK,Slovakia,V4100,Carrots,Vegetables,minor,2021,1782.0,3,520.0,,3.4269230769230767,ok
+SK,Slovakia,V4210,Onions,Vegetables,minor,2014,7631.0,4,780.0,,9.783333333333333,ok
+SK,Slovakia,V4210,Onions,Vegetables,minor,2018,1431.0,2,880.0,,1.6261363636363637,ok
+SK,Slovakia,V4210,Onions,Vegetables,minor,2021,9281.0,2,1110.0,,8.36126126126126,ok
+SK,Slovakia,V5100,Fresh peas,Vegetables,minor,2014,816.0,3,760.0,,1.0736842105263158,ok
+SK,Slovakia,V5100,Fresh peas,Vegetables,minor,2018,1832.0,3,1140.0,,1.6070175438596492,ok
+SK,Slovakia,V5100,Fresh peas,Vegetables,minor,2021,2888.0,3,1070.0,,2.6990654205607476,ok
+SK,Slovakia,W1000,Grapes,Permanent crops,major,2014,92686.0,5,8760.0,,10.580593607305936,ok
+SK,Slovakia,W1000,Grapes,Permanent crops,major,2018,8438.0,2,8010.0,,1.0534332084893883,ok
+SK,Slovakia,W1000,Grapes,Permanent crops,major,2021,134484.0,4,7750.0,,17.352774193548388,ok

@@ -1,0 +1,11 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+.ipynb_checkpoints/
+data/raw/
+*.duckdb.wal
+.DS_Store
+.pytest_cache/
+venv312/
